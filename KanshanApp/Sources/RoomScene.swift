@@ -12,6 +12,10 @@ final class RoomScene: SKScene {
     private var lastPositionReport: TimeInterval = 0
     private let world = SKNode()
     private let character = SKSpriteNode()
+    private let walkingOutfit = SKSpriteNode()
+    private var walkingOutfitFrames: [SKTexture] = []
+    private var walkFrameEnds: [Int] = []
+    private var displayedWalkFrame: Int?
     private let shadow = SKShapeNode(ellipseOf: CGSize(width: 54, height: 12))
     private let nightShade = SKSpriteNode(color: UIColor(red: 0.13, green: 0.20, blue: 0.38, alpha: 1), size: .zero)
     private let window = SKSpriteNode()
@@ -36,6 +40,7 @@ final class RoomScene: SKScene {
         scaleMode = .resizeFill
         addChild(world)
         loadTextures()
+        loadWalkTiming()
         buildRoom()
         nextIdleWalk = 5
     }
@@ -57,6 +62,35 @@ final class RoomScene: SKScene {
             }
         }
     }
+    /// The source pack has five short inbetweens. Use its millisecond timecodes
+    /// so display refreshes never accumulate rounding error across the loop.
+    private func loadWalkTiming() {
+        struct Timing: Decodable { let frameDurationsMs: [Int] }
+        guard let url = Bundle.main.url(forResource: "animation-manifest", withExtension: "json", subdirectory: "Animations/Walk"),
+              let data = try? Data(contentsOf: url),
+              let timing = try? JSONDecoder().decode(Timing.self, from: data),
+              timing.frameDurationsMs.count == textures["Walk"]?.count,
+              timing.frameDurationsMs.allSatisfy({ $0 > 0 }) else { return }
+        var end = 0
+        walkFrameEnds = timing.frameDurationsMs.map { end += $0; return end }
+    }
+
+    private func loadWalkingOutfit(_ name: String?) -> [SKTexture] {
+        guard let name,
+              let url = Bundle.main.url(forResource: name, withExtension: "png", subdirectory: "Animations/WearWalk"),
+              let image = UIImage(contentsOfFile: url.path) else { return [] }
+        let sheet = SKTexture(image: image)
+        let tile: CGFloat = 1.0 / 6
+        return (0..<36).map { index in
+            // PNG rows start at the top, SpriteKit texture coordinates at the bottom.
+            let rect = CGRect(x: CGFloat(index % 6) * tile, y: CGFloat(5 - index / 6) * tile,
+                              width: tile, height: tile)
+            let texture = SKTexture(rect: rect, in: sheet)
+            texture.filteringMode = .linear
+            return texture
+        }
+    }
+
     @discardableResult
     private func art(_ name: String, x: CGFloat, y: CGFloat, width: CGFloat, z: CGFloat, hotspot: String? = nil) -> SKSpriteNode {
         let texture = SKTexture(imageNamed: name)
@@ -106,12 +140,15 @@ final class RoomScene: SKScene {
         character.removeAllActions()
         character.texture = textures["Pet"]?.first ?? SKTexture(imageNamed: "character_standing_compact")
         character.anchorPoint = CGPoint(x:0.5,y:17.0/320)
+        character.setScale(1)
         character.size = CGSize(width:108*scale,height:108*scale)
         character.position = p(groundX,617);character.zPosition = 15;character.name = "character"
-        character.xScale = 1
         world.addChild(character)
+        walkingOutfit.anchorPoint = character.anchorPoint
+        walkingOutfit.size = character.size
+        walkingOutfit.zPosition = 0.1
+        if walkingOutfit.parent == nil { character.addChild(walkingOutfit) }
         applyClothing()
-        idle()
         nightShade.size = size;nightShade.position = CGPoint(x:size.width/2,y:size.height/2)
         nightShade.zPosition = 25;nightShade.alpha = night ? 0.23 : 0
         world.addChild(nightShade)
@@ -162,11 +199,17 @@ final class RoomScene: SKScene {
             nightShade.run(.fadeAlpha(to:night ? 0.23:0,duration:1.2))
             halo.run(.fadeAlpha(to:night ? 1:0.25,duration:1.2))
         }
-        if outfitName != outfit {outfitName=outfit;applyClothing()}
+        if outfitName != outfit {
+            outfitName = outfit
+            walkingOutfitFrames = loadWalkingOutfit(outfit)
+            if ready { applyClothing() }
+        }
         if isAway != away {
             isAway=away
             if away {
-                character.removeAllActions();character.run(.fadeOut(withDuration:0.4));shadow.isHidden=true
+                stopCharacterMotion()
+                idle()
+                character.run(.fadeOut(withDuration:0.4));shadow.isHidden=true
             } else {
                 character.isHidden=false;character.alpha=0;shadow.isHidden=false
                 character.run(.sequence([.fadeIn(withDuration:0.5),.run{self.celebrate()}]))
@@ -189,36 +232,32 @@ final class RoomScene: SKScene {
         // Wardrobe and room use the same normalized image and the same foot pivot.
         dressedTexture = outfitName.map { SKTexture(image: CompanionArtwork.frame(for: $0)) }
         dressedTexture?.filteringMode = .linear
-        character.removeAllActions()
-        character.xScale = 1; character.yScale = 1; character.zRotation = 0
-        groundX = character.position.x / max(scale, 0.01)
-        shadow.removeAllActions(); shadow.position = character.position
+        stopCharacterMotion()
         idle()
     }
-    private func frameAction(_ key: String) -> SKAction {
+    private func stopCharacterMotion() {
+        character.removeAllActions()
+        character.setScale(1)
+        character.zRotation = 0
+        groundX = character.position.x / max(scale, 0.01)
+        shadow.removeAllActions()
+        shadow.position = character.position
+        walkingOutfit.isHidden = true
+        displayedWalkFrame = nil
+    }
+    private func petAction() -> SKAction {
         if dressedTexture != nil {
-            // No dressed frame packs were supplied. Keep the original worn
-            // artwork intact while giving it a small whole-body response.
-            // The original 36/32 frame animations remain in use when undressed.
-            if key == "Pet" {
-                return .sequence([.scaleY(to: 0.97, duration: 0.32), .scaleY(to: 1.01, duration: 0.36),
-                                  .scaleY(to: 0.98, duration: 0.32), .scaleY(to: 1, duration: 0.36),
-                                  .wait(forDuration: 1.2)])
-            }
-            return .sequence([
-                .group([.rotate(toAngle: 0.012, duration: 0.18), .scaleY(to: 0.986, duration: 0.18)]),
-                .group([.rotate(toAngle: -0.012, duration: 0.20), .scaleY(to: 1.008, duration: 0.20)]),
-                .group([.rotate(toAngle: 0, duration: 0.18), .scaleY(to: 1, duration: 0.18)])
-            ])
+            return .sequence([.scaleY(to: 0.97, duration: 0.32), .scaleY(to: 1.01, duration: 0.36),
+                              .scaleY(to: 0.98, duration: 0.32), .scaleY(to: 1, duration: 0.36),
+                              .wait(forDuration: 1.2)])
         }
-        guard let frames=textures[key],!frames.isEmpty else {return .wait(forDuration:0.1)}
-        return .sequence(frames.enumerated().map{index,texture in
-            let duration:Double=key=="Pet" ? 0.08:((24...28).contains(index) ? 0.02:0.04)
-            return .sequence([.setTexture(texture),.wait(forDuration:duration)])
-        })
+        guard let frames = textures["Pet"], !frames.isEmpty else { return .wait(forDuration: 0.1) }
+        return .animate(with: frames, timePerFrame: 0.08, resize: false, restore: false)
     }
     private func idle() {
         character.removeAction(forKey: "breathing")
+        walkingOutfit.isHidden = true
+        displayedWalkFrame = nil
         character.texture = dressedTexture ?? textures["Pet"]?.first
         character.yScale = 1; character.zRotation = 0
         if !reducedMotion {
@@ -227,16 +266,16 @@ final class RoomScene: SKScene {
     }
     func pet() {
         guard !isAway else {return}
-        character.removeAllActions();character.xScale=1;character.yScale=1
-        shadow.removeAllActions();shadow.position=character.position;groundX=character.position.x/scale
-        character.run(.sequence([frameAction("Pet"),.run{self.idle()}]),withKey:"action")
+        stopCharacterMotion()
+        character.texture = dressedTexture ?? textures["Pet"]?.first
+        character.run(.sequence([petAction(),.run{self.idle()}]),withKey:"action")
         hearts(at:character.position)
     }
     func feed(_ foodArtName: String? = nil) {
         guard !isAway else {return}
-        character.removeAllActions();character.xScale=1;character.yScale=1
-        shadow.removeAllActions();shadow.position=character.position;groundX=character.position.x/scale
-        character.run(.sequence([frameAction("Pet"),.run{self.idle()}]),withKey:"action")
+        stopCharacterMotion()
+        character.texture = dressedTexture ?? textures["Pet"]?.first
+        character.run(.sequence([petAction(),.run{self.idle()}]),withKey:"action")
         hearts(at:character.position,color:UIColor(red:0.92,green:0.68,blue:0.35,alpha:1))
         if let foodArtName, !reducedMotion {
             let food=SKSpriteNode(imageNamed:foodArtName)
@@ -246,7 +285,11 @@ final class RoomScene: SKScene {
             food.run(.sequence([.group([.move(to:CGPoint(x:character.position.x+16*scale,y:character.position.y+75*scale),duration:0.65),.rotate(byAngle:-0.25,duration:0.65)]),.group([.scale(to:0.2,duration:0.3),.fadeOut(withDuration:0.3)]),.removeFromParent()]))
         }
     }
-    private func celebrate() { hearts(at:character.position);idle() }
+    private func celebrate() {
+        stopCharacterMotion()
+        hearts(at: character.position)
+        idle()
+    }
     private func hearts(at point:CGPoint,color:UIColor=UIColor(red:0.88,green:0.59,blue:0.58,alpha:1)) {
         guard !reducedMotion else {return}
         for i in 0..<5 {
@@ -257,16 +300,40 @@ final class RoomScene: SKScene {
         }
     }
     func walk(to refX: CGFloat) {
-        guard !isAway,character.action(forKey:"action")==nil else {return}
-        let target=min(max(refX,122),240)
-        character.removeAction(forKey:"breathing")
-        character.xScale=target<groundX ? -1:1;character.yScale=1
-        let duration=Double(abs(target-groundX)/24)
-        character.run(.repeatForever(frameAction("Walk")),withKey:"walking")
-        character.run(.sequence([.move(to:p(target,617),duration:max(duration,0.8)),.run{
-            self.groundX=target;self.character.removeAction(forKey:"walking");self.character.xScale=1;self.idle()
-        }]),withKey:"action")
-        shadow.run(.move(to:p(target,617),duration:max(duration,0.8)))
+        guard !isAway, character.action(forKey: "action") == nil,
+              let frames = textures["Walk"], let cycleMs = walkFrameEnds.last else { return }
+        let target = min(max(refX, 122), 240)
+        let startX = character.position.x / scale
+        let distance = target - startX
+        guard abs(distance) >= 1 else { return }
+
+        character.removeAction(forKey: "breathing")
+        character.xScale = distance < 0 ? -1 : 1
+        character.yScale = 1
+        let duration = Double(abs(distance) / 29)
+        walkingOutfit.isHidden = walkingOutfitFrames.count != frames.count
+        let move = SKAction.customAction(withDuration: duration) { [weak self] _, elapsed in
+            guard let self else { return }
+            let phaseMs = Int(Double(elapsed) * 1000) % cycleMs
+            let index = self.walkFrameEnds.firstIndex(where: { phaseMs < $0 }) ?? 0
+            if self.displayedWalkFrame != index {
+                self.character.texture = frames[index]
+                if !self.walkingOutfit.isHidden { self.walkingOutfit.texture = self.walkingOutfitFrames[index] }
+                self.displayedWalkFrame = index
+            }
+            let fraction = min(elapsed / CGFloat(duration), 1)
+            self.groundX = startX + distance * fraction
+            self.character.position = self.p(self.groundX, 617)
+            self.shadow.position = self.character.position
+        }
+        character.run(.sequence([move, .run { [weak self] in
+            guard let self else { return }
+            self.groundX = target
+            self.character.position = self.p(target, 617)
+            self.shadow.position = self.character.position
+            self.character.xScale = 1
+            self.idle()
+        }]), withKey: "action")
     }
     override func update(_ currentTime:TimeInterval) {
         if currentTime-lastPositionReport>0.15 {
@@ -277,7 +344,9 @@ final class RoomScene: SKScene {
         if nextIdleWalk==5 {nextIdleWalk=currentTime+5}
         if currentTime>nextIdleWalk {
             nextIdleWalk=currentTime+Double.random(in:12...20)
-            walk(to:CGFloat.random(in:135...235))
+            // Give an idle stroll enough distance for at least one complete stride.
+            let target: CGFloat = groundX < 184 ? .random(in: 225...240) : .random(in: 125...142)
+            walk(to: target)
         }
     }
     override func touchesBegan(_ touches:Set<UITouch>,with event:UIEvent?) {
@@ -311,7 +380,7 @@ struct RoomRenderer: UIViewRepresentable {
         let view=RoomSKView()
         view.backgroundColor = .clear
         view.allowsTransparency=true
-        view.preferredFramesPerSecond=30
+        view.preferredFramesPerSecond=60
         view.ignoresSiblingOrder=true
         view.presentScene(scene)
         return view

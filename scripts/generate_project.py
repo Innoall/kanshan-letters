@@ -45,14 +45,14 @@ for typ in ['project','target']:
    'SWIFT_OPTIMIZATION_LEVEL':'-Onone' if cfg=='Debug' else '-O',
   }
   if typ=='target':settings.update({
-   'ASSETCATALOG_COMPILER_APPICON_NAME':'AppIcon','CODE_SIGN_STYLE':'Automatic','CURRENT_PROJECT_VERSION':'6',
+   'ASSETCATALOG_COMPILER_APPICON_NAME':'AppIcon','CODE_SIGN_STYLE':'Automatic','CURRENT_PROJECT_VERSION':'7',
    'GENERATE_INFOPLIST_FILE':'NO','INFOPLIST_FILE':'KanshanApp/Info.plist','INFOPLIST_KEY_CFBundleDisplayName':'看山来信',
    'INFOPLIST_KEY_LSApplicationCategoryType':'public.app-category.lifestyle',
    'INFOPLIST_KEY_UIApplicationSceneManifest_Generation':'YES','INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents':'YES',
    'INFOPLIST_KEY_UILaunchScreen_Generation':'YES','INFOPLIST_KEY_UISupportedInterfaceOrientations':'UIInterfaceOrientationPortrait',
    'INFOPLIST_KEY_ITSAppUsesNonExemptEncryption':'NO',
    'LD_RUNPATH_SEARCH_PATHS':'$(inherited) @executable_path/Frameworks',
-   'MARKETING_VERSION':'0.1.5','PRODUCT_BUNDLE_IDENTIFIER':'com.kanshan.letters','PRODUCT_NAME':'Kanshan',
+   'MARKETING_VERSION':'0.1.6','PRODUCT_BUNDLE_IDENTIFIER':'com.kanshan.letters','PRODUCT_NAME':'Kanshan',
    'SUPPORTED_PLATFORMS':'iphoneos iphonesimulator','SUPPORTS_MACCATALYST':'NO','TARGETED_DEVICE_FAMILY':'1',
    'SWIFT_EMIT_LOC_STRINGS':'YES','ENABLE_PREVIEWS':'YES',
   })
