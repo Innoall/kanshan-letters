@@ -177,8 +177,7 @@ func routeFromFeature(_ sheet: AppSheet, store: AppStore) {
     DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { store.open(sheet) }
 }
 
-/// One normalized drawing is shared by the wardrobe and the room. Product
-/// thumbnails are never used in place of the six supplied dressed characters.
+/// The wardrobe and the room use the same foot-aligned character drawing.
 @MainActor
 enum CompanionArtwork {
     private static var frames: [String: UIImage] = [:]
@@ -189,12 +188,13 @@ enum CompanionArtwork {
         "character_bandana": CGRect(x: 3, y: 0, width: 919, height: 1695),
         "character_goggles": CGRect(x: 8, y: 2, width: 909, height: 1689),
         "character_sweater": CGRect(x: 8, y: 11, width: 896, height: 1661),
-        "outfit_scarf_blue": CGRect(x: 166, y: 171, width: 907, height: 1000),
         "outfit_star": CGRect(x: 105, y: 385, width: 1043, height: 534)
     ]
     static func fullBodyName(for artName: String?) -> String? {
         switch artName {
         case "outfit_scarf_red": return "character_scarf"
+        case "outfit_scarf_blue": return "character_wearing_blue_scarf"
+        case "outfit_gloves": return "character_wearing_gloves"
         case "outfit_hat": return "character_hat"
         case "outfit_bell": return "character_bell"
         case "outfit_bandana": return "character_bandana"
@@ -217,21 +217,8 @@ enum CompanionArtwork {
                 // These coordinates are the original animation's common foot
                 // canvas: visible body y=24...304, pivot at (160,303).
                 UIImage(named: "character_standing_compact")?.draw(in: CGRect(x: 81, y: 24, width: 153, height: 280))
-                switch artName {
-                case "outfit_scarf_blue":
-                    draw("outfit_scarf_blue", width: 112, at: CGPoint(x: 160, y: 176))
-                case "outfit_star":
+                if artName == "outfit_star" {
                     draw("outfit_star", width: 53, at: CGPoint(x: 197, y: 49))
-                case "outfit_gloves":
-                    if let source = UIImage(named: "outfit_gloves")?.cgImage {
-                        for (rect, x) in [(CGRect(x: 53, y: 256, width: 573, height: 754), CGFloat(75)),
-                                          (CGRect(x: 627, y: 256, width: 574, height: 754), CGFloat(204))] {
-                            if let glove = source.cropping(to: rect) {
-                                UIImage(cgImage: glove).draw(in: CGRect(x: x, y: 181, width: 42, height: 55.3))
-                            }
-                        }
-                    }
-                default: break
                 }
             }
         }
