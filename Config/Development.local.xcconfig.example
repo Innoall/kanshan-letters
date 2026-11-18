@@ -1,0 +1,5 @@
+// Copy to Development.local.xcconfig for local Debug builds only.
+// Set your Mac's LAN address; use /$()/ to preserve // in xcconfig syntax.
+KANSHAN_API_BASE_URL = http:/$()/192.168.1.100:8787
+// Must match APP_API_TOKEN in server/.env. Generate a new random value locally.
+KANSHAN_DEVELOPMENT_TOKEN =

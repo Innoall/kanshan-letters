@@ -1,0 +1,68 @@
+# Local build outputs and screenshots
+.build/
+.derivedData/
+.derivedDevice/
+.build-reference/
+DerivedData/
+build/
+output/
+tmp/
+
+# Reviewed deliverables are backed up with the project. Keep account/auth captures local.
+!output/
+output/*
+!output/pdf/
+output/pdf/*
+!output/pdf/*.pdf
+!output/pdf/看山来信_功能说明封面.png
+!output/kanshan-home-demo.mp4
+!output/preview.png
+!output/ui-refinement-preview.png
+!output/screenshots/
+output/screenshots/*
+!output/screenshots/ui-0.1.4/
+!output/screenshots/home.png
+!output/screenshots/wardrobe.png
+!output/screenshots/arrival.png
+!output/screenshots/journey.png
+!output/screenshots/chat-online.png
+!output/screenshots/letter-online.png
+!output/screenshots/character-presets.png
+!output/screenshots/preset-letter.png
+!output/screenshots/preset-letter-preview.png
+!output/screenshots/reset-demo-confirmation.png
+!output/screenshots/reset-demo-preview.png
+!output/screenshots/connection-quota-error.png
+
+# Xcode per-user state
+**/xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Local runtimes and caches
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+server/node_modules/
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+!**/.env.example
+server/.env
+server/.env.*
+!server/.env.example
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Per-machine development endpoint and proxy access
+Config/*.local.xcconfig

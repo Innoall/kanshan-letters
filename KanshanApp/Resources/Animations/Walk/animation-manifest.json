@@ -1,0 +1,590 @@
+{
+  "name": "刘看山 · 朝右原地走路 · 25→26补帧版",
+  "animationType": "frame-by-frame",
+  "boneRig": false,
+  "frameCount": 36,
+  "canvas": {
+    "width": 320,
+    "height": 320
+  },
+  "timing": "variable-duration",
+  "baseFrameDurationMs": 40,
+  "transitionFrameDurationMs": 20,
+  "frameDurationsMs": [
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    20,
+    20,
+    20,
+    20,
+    20,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40,
+    40
+  ],
+  "cycleDurationMs": 1340,
+  "loop": true,
+  "playbackOrder": "01→02→…→36→01",
+  "sourceOrder": "1→…→25→25a→25b→25c→25d→26→…→32→1",
+  "pivot": {
+    "x": 160,
+    "y": 303
+  },
+  "revision": {
+    "previousFrameCount": 32,
+    "addedFrameCount": 4,
+    "insertedBetweenOriginalFrames": [
+      25,
+      26
+    ],
+    "unchangedOriginalFrames": 32
+  },
+  "intermediateFrameMethod": {
+    "type": "pre-rendered-inbetweens",
+    "feet": "image-tool-painted texture with alpha masks from endpoint contour references",
+    "upperBody": "retained from original frame 25",
+    "realtimeDeformation": false,
+    "boneRig": false,
+    "limbRotation": false
+  },
+  "sourceCharacter": "手机全屏分层_v4/透明图层/90_刘看山_原始透明角色.png",
+  "spriteSheet": {
+    "file": "02_36帧精灵图_6x6.png",
+    "columns": 6,
+    "rows": 6,
+    "width": 1920,
+    "height": 1920
+  },
+  "frames": [
+    {
+      "index": 1,
+      "file": "透明帧/walk_01.png",
+      "durationMs": 40,
+      "sourceLabel": "1",
+      "originalFrame": 1,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 2,
+      "file": "透明帧/walk_02.png",
+      "durationMs": 40,
+      "sourceLabel": "2",
+      "originalFrame": 2,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 320,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 3,
+      "file": "透明帧/walk_03.png",
+      "durationMs": 40,
+      "sourceLabel": "3",
+      "originalFrame": 3,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 4,
+      "file": "透明帧/walk_04.png",
+      "durationMs": 40,
+      "sourceLabel": "4",
+      "originalFrame": 4,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 960,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 5,
+      "file": "透明帧/walk_05.png",
+      "durationMs": 40,
+      "sourceLabel": "5",
+      "originalFrame": 5,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1280,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 6,
+      "file": "透明帧/walk_06.png",
+      "durationMs": 40,
+      "sourceLabel": "6",
+      "originalFrame": 6,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 7,
+      "file": "透明帧/walk_07.png",
+      "durationMs": 40,
+      "sourceLabel": "7",
+      "originalFrame": 7,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 8,
+      "file": "透明帧/walk_08.png",
+      "durationMs": 40,
+      "sourceLabel": "8",
+      "originalFrame": 8,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 320,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 9,
+      "file": "透明帧/walk_09.png",
+      "durationMs": 40,
+      "sourceLabel": "9",
+      "originalFrame": 9,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 640,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 10,
+      "file": "透明帧/walk_10.png",
+      "durationMs": 40,
+      "sourceLabel": "10",
+      "originalFrame": 10,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 960,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 11,
+      "file": "透明帧/walk_11.png",
+      "durationMs": 40,
+      "sourceLabel": "11",
+      "originalFrame": 11,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1280,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 12,
+      "file": "透明帧/walk_12.png",
+      "durationMs": 40,
+      "sourceLabel": "12",
+      "originalFrame": 12,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 13,
+      "file": "透明帧/walk_13.png",
+      "durationMs": 40,
+      "sourceLabel": "13",
+      "originalFrame": 13,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 14,
+      "file": "透明帧/walk_14.png",
+      "durationMs": 40,
+      "sourceLabel": "14",
+      "originalFrame": 14,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 320,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 15,
+      "file": "透明帧/walk_15.png",
+      "durationMs": 40,
+      "sourceLabel": "15",
+      "originalFrame": 15,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 640,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 16,
+      "file": "透明帧/walk_16.png",
+      "durationMs": 40,
+      "sourceLabel": "16",
+      "originalFrame": 16,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 960,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 17,
+      "file": "透明帧/walk_17.png",
+      "durationMs": 40,
+      "sourceLabel": "17",
+      "originalFrame": 17,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1280,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 18,
+      "file": "透明帧/walk_18.png",
+      "durationMs": 40,
+      "sourceLabel": "18",
+      "originalFrame": 18,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 19,
+      "file": "透明帧/walk_19.png",
+      "durationMs": 40,
+      "sourceLabel": "19",
+      "originalFrame": 19,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 20,
+      "file": "透明帧/walk_20.png",
+      "durationMs": 40,
+      "sourceLabel": "20",
+      "originalFrame": 20,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 320,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 21,
+      "file": "透明帧/walk_21.png",
+      "durationMs": 40,
+      "sourceLabel": "21",
+      "originalFrame": 21,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 640,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 22,
+      "file": "透明帧/walk_22.png",
+      "durationMs": 40,
+      "sourceLabel": "22",
+      "originalFrame": 22,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 960,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 23,
+      "file": "透明帧/walk_23.png",
+      "durationMs": 40,
+      "sourceLabel": "23",
+      "originalFrame": 23,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1280,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 24,
+      "file": "透明帧/walk_24.png",
+      "durationMs": 40,
+      "sourceLabel": "24",
+      "originalFrame": 24,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 25,
+      "file": "透明帧/walk_25.png",
+      "durationMs": 20,
+      "sourceLabel": "25",
+      "originalFrame": 25,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 26,
+      "file": "透明帧/walk_26.png",
+      "durationMs": 20,
+      "sourceLabel": "25a",
+      "originalFrame": null,
+      "addedIntermediate": true,
+      "rect": {
+        "x": 320,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 27,
+      "file": "透明帧/walk_27.png",
+      "durationMs": 20,
+      "sourceLabel": "25b",
+      "originalFrame": null,
+      "addedIntermediate": true,
+      "rect": {
+        "x": 640,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 28,
+      "file": "透明帧/walk_28.png",
+      "durationMs": 20,
+      "sourceLabel": "25c",
+      "originalFrame": null,
+      "addedIntermediate": true,
+      "rect": {
+        "x": 960,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 29,
+      "file": "透明帧/walk_29.png",
+      "durationMs": 20,
+      "sourceLabel": "25d",
+      "originalFrame": null,
+      "addedIntermediate": true,
+      "rect": {
+        "x": 1280,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 30,
+      "file": "透明帧/walk_30.png",
+      "durationMs": 40,
+      "sourceLabel": "26",
+      "originalFrame": 26,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 1280,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 31,
+      "file": "透明帧/walk_31.png",
+      "durationMs": 40,
+      "sourceLabel": "27",
+      "originalFrame": 27,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 0,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 32,
+      "file": "透明帧/walk_32.png",
+      "durationMs": 40,
+      "sourceLabel": "28",
+      "originalFrame": 28,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 320,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 33,
+      "file": "透明帧/walk_33.png",
+      "durationMs": 40,
+      "sourceLabel": "29",
+      "originalFrame": 29,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 640,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 34,
+      "file": "透明帧/walk_34.png",
+      "durationMs": 40,
+      "sourceLabel": "30",
+      "originalFrame": 30,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 960,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 35,
+      "file": "透明帧/walk_35.png",
+      "durationMs": 40,
+      "sourceLabel": "31",
+      "originalFrame": 31,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1280,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 36,
+      "file": "透明帧/walk_36.png",
+      "durationMs": 40,
+      "sourceLabel": "32",
+      "originalFrame": 32,
+      "addedIntermediate": false,
+      "rect": {
+        "x": 1600,
+        "y": 1600,
+        "width": 320,
+        "height": 320
+      }
+    }
+  ]
+}

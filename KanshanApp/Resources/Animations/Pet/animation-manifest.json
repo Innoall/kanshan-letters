@@ -1,0 +1,482 @@
+{
+  "name": "刘看山 · 摸摸反应 · 32帧",
+  "animationType": "frame-by-frame",
+  "boneRig": false,
+  "frameCount": 32,
+  "canvas": {
+    "width": 320,
+    "height": 320
+  },
+  "fps": 12.5,
+  "frameDurationMs": 80,
+  "cycleDurationMs": 2560,
+  "loop": true,
+  "playbackOrder": "01→02→…→32→01",
+  "pivot": {
+    "x": 160,
+    "y": 303
+  },
+  "phases": [
+    {
+      "name": "基准",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "name": "响应",
+      "start": 2,
+      "end": 8
+    },
+    {
+      "name": "眯眼后压",
+      "start": 9,
+      "end": 16
+    },
+    {
+      "name": "舒适",
+      "start": 17,
+      "end": 20
+    },
+    {
+      "name": "恢复",
+      "start": 21,
+      "end": 28
+    },
+    {
+      "name": "收尾",
+      "start": 29,
+      "end": 32
+    }
+  ],
+  "action": "双耳向后下压、双眼舒服眯起，再恢复站姿",
+  "oneShot": {
+    "startFrame": 1,
+    "lastPlayedFrame": 32,
+    "stoppedFrame": 1,
+    "durationMs": 2560
+  },
+  "staticBody": {
+    "firstRow": 128,
+    "referenceFile": "制作过程/原始站姿_320.png",
+    "rgbaDifferences": 0
+  },
+  "neutralEndpoints": {
+    "firstFrame": 1,
+    "lastFrame": 32,
+    "matchesOriginalPose": true
+  },
+  "composition": {
+    "modifiedLayers": [
+      "ear caps",
+      "eyes"
+    ],
+    "preserved": [
+      "nose",
+      "body rows y>=128"
+    ],
+    "sourceHeadDrawings": 28,
+    "closingFrames": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "closingPose": "original neutral pose",
+    "farEye": "scaled from same-frame near-eye drawing",
+    "eyeRecovery": "reverse reuse of eye-closing drawings"
+  },
+  "sourceCharacter": "手机全屏分层_v4/透明图层/90_刘看山_原始透明角色.png",
+  "spriteSheet": {
+    "file": "02_32帧精灵图_8x4.png",
+    "columns": 8,
+    "rows": 4,
+    "width": 2560,
+    "height": 1280
+  },
+  "frames": [
+    {
+      "index": 1,
+      "file": "透明帧/pet_01.png",
+      "durationMs": 80,
+      "phase": "基准",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 2,
+      "file": "透明帧/pet_02.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 320,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 3,
+      "file": "透明帧/pet_03.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 640,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 4,
+      "file": "透明帧/pet_04.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 960,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 5,
+      "file": "透明帧/pet_05.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 1280,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 6,
+      "file": "透明帧/pet_06.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 1600,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 7,
+      "file": "透明帧/pet_07.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 1920,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 8,
+      "file": "透明帧/pet_08.png",
+      "durationMs": 80,
+      "phase": "响应",
+      "rect": {
+        "x": 2240,
+        "y": 0,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 9,
+      "file": "透明帧/pet_09.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 0,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 10,
+      "file": "透明帧/pet_10.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 320,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 11,
+      "file": "透明帧/pet_11.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 640,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 12,
+      "file": "透明帧/pet_12.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 960,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 13,
+      "file": "透明帧/pet_13.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 1280,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 14,
+      "file": "透明帧/pet_14.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 1600,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 15,
+      "file": "透明帧/pet_15.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 1920,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 16,
+      "file": "透明帧/pet_16.png",
+      "durationMs": 80,
+      "phase": "眯眼后压",
+      "rect": {
+        "x": 2240,
+        "y": 320,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 17,
+      "file": "透明帧/pet_17.png",
+      "durationMs": 80,
+      "phase": "舒适",
+      "rect": {
+        "x": 0,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 18,
+      "file": "透明帧/pet_18.png",
+      "durationMs": 80,
+      "phase": "舒适",
+      "rect": {
+        "x": 320,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 19,
+      "file": "透明帧/pet_19.png",
+      "durationMs": 80,
+      "phase": "舒适",
+      "rect": {
+        "x": 640,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 20,
+      "file": "透明帧/pet_20.png",
+      "durationMs": 80,
+      "phase": "舒适",
+      "rect": {
+        "x": 960,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 21,
+      "file": "透明帧/pet_21.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 1280,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 22,
+      "file": "透明帧/pet_22.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 1600,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 23,
+      "file": "透明帧/pet_23.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 1920,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 24,
+      "file": "透明帧/pet_24.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 2240,
+        "y": 640,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 25,
+      "file": "透明帧/pet_25.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 0,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 26,
+      "file": "透明帧/pet_26.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 320,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 27,
+      "file": "透明帧/pet_27.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 640,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 28,
+      "file": "透明帧/pet_28.png",
+      "durationMs": 80,
+      "phase": "恢复",
+      "rect": {
+        "x": 960,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 29,
+      "file": "透明帧/pet_29.png",
+      "durationMs": 80,
+      "phase": "收尾",
+      "rect": {
+        "x": 1280,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 30,
+      "file": "透明帧/pet_30.png",
+      "durationMs": 80,
+      "phase": "收尾",
+      "rect": {
+        "x": 1600,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 31,
+      "file": "透明帧/pet_31.png",
+      "durationMs": 80,
+      "phase": "收尾",
+      "rect": {
+        "x": 1920,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    },
+    {
+      "index": 32,
+      "file": "透明帧/pet_32.png",
+      "durationMs": 80,
+      "phase": "收尾",
+      "rect": {
+        "x": 2240,
+        "y": 960,
+        "width": 320,
+        "height": 320
+      }
+    }
+  ]
+}

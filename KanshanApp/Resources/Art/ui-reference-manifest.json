@@ -1,0 +1,143 @@
+{
+  "source": "resources/figma-reference/screens/最终版-页面参考.pdf",
+  "source_sha256": "65f4e6a302a591e7792c4512d24bb00388354b8286f12ba77c396c52299e86bb",
+  "coordinate_convention": "PDF points [x0, top, x1, bottom]",
+  "icons": {
+    "home": {
+      "page": 8,
+      "bounds": [
+        216,
+        62,
+        240,
+        86
+      ],
+      "curve_count": 20,
+      "resource": "KanshanApp/Resources/Art/ui_icon_home.pdf"
+    },
+    "shop": {
+      "page": 8,
+      "bounds": [
+        276,
+        62,
+        300,
+        86
+      ],
+      "curve_count": 28,
+      "resource": "KanshanApp/Resources/Art/ui_icon_shop.pdf"
+    },
+    "calendar": {
+      "page": 8,
+      "bounds": [
+        336,
+        62,
+        360,
+        86
+      ],
+      "curve_count": 37,
+      "resource": "KanshanApp/Resources/Art/ui_icon_calendar.pdf"
+    },
+    "chat": {
+      "page": 8,
+      "bounds": [
+        32,
+        740,
+        56,
+        764
+      ],
+      "curve_count": 29,
+      "resource": "KanshanApp/Resources/Art/ui_icon_chat.pdf"
+    },
+    "mail": {
+      "page": 8,
+      "bounds": [
+        336,
+        668,
+        360,
+        692
+      ],
+      "curve_count": 27,
+      "resource": "KanshanApp/Resources/Art/ui_icon_mail.pdf"
+    },
+    "travel": {
+      "page": 8,
+      "bounds": [
+        336,
+        732,
+        360,
+        756
+      ],
+      "curve_count": 31,
+      "resource": "KanshanApp/Resources/Art/ui_icon_travel.pdf"
+    },
+    "snowflake": {
+      "page": 8,
+      "bounds": [
+        26,
+        64,
+        42,
+        82
+      ],
+      "curve_count": 39,
+      "resource": "KanshanApp/Resources/Art/ui_icon_snowflake.pdf"
+    },
+    "send": {
+      "page": 41,
+      "bounds": [
+        337,
+        781,
+        357,
+        801
+      ],
+      "curve_count": 11,
+      "resource": "KanshanApp/Resources/Art/ui_icon_send.pdf"
+    },
+    "back": {
+      "page": 50,
+      "bounds": [
+        24,
+        62,
+        48,
+        86
+      ],
+      "curve_count": 5,
+      "resource": "KanshanApp/Resources/Art/ui_icon_back.pdf"
+    },
+    "close": {
+      "page": 50,
+      "bounds": [
+        24,
+        62,
+        48,
+        86
+      ],
+      "curve_count": 5,
+      "resource": "KanshanApp/Resources/Art/ui_icon_close.pdf"
+    }
+  },
+  "note": "Icons are exact transformed curve/path geometry copied from final Figma PDF. close is the original back chevron, matching ordinary-page navigation.",
+  "background": {
+    "page": 50,
+    "size_points": [
+      390,
+      844
+    ],
+    "retained": "first three background vector groups, original upper-right warm and lower-left blue blur forms /X1 and /X2 with opacities .45/.6",
+    "excluded": "all text, stars, status bar, navigation, paper, controls and home indicator",
+    "resource": "KanshanApp/Resources/Art/ui_page_background.pdf"
+  },
+  "avatar": {
+    "page": 41,
+    "bounds": [
+      16,
+      94,
+      56,
+      134
+    ],
+    "size_pixels": [
+      160,
+      160
+    ],
+    "source_character": "character_standing.png (1145x1374), scaled/cropped by the original Figma avatar component",
+    "resource": "KanshanApp/Resources/Art/ui_avatar_kanshan.png"
+  }
+}

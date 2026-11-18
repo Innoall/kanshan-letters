@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "animations": {
+    "walk": {
+      "folder": "Animations/Walk",
+      "frameCount": 36,
+      "canvas": {
+        "width": 320,
+        "height": 320
+      },
+      "pivot": {
+        "x": 160,
+        "y": 303
+      },
+      "cycleDurationMs": 1340,
+      "loop": true,
+      "frames": [
+        {
+          "file": "Animations/Walk/walk_01.png",
+          "durationMs": 40,
+          "sha256": "69bd5a9afe12515f81ff8ccdebd13e6cf94bac126630d100550d6e36cfda08df"
+        },
+        {
+          "file": "Animations/Walk/walk_02.png",
+          "durationMs": 40,
+          "sha256": "d5436ea0612f9b89cdbe68347fcae0d4432c45779c6b33dfff8b9d19bd54c95b"
+        },
+        {
+          "file": "Animations/Walk/walk_03.png",
+          "durationMs": 40,
+          "sha256": "dab75b04aa14f3af473e6082e8da77a36f2be43cff1093361cf481fcf7b78ccd"
+        },
+        {
+          "file": "Animations/Walk/walk_04.png",
+          "durationMs": 40,
+          "sha256": "c3bbf0f2bc1db560f6d8fee4e0612c4dc854257d2a6a69cfe0867ea65542c7a8"
+        },
+        {
+          "file": "Animations/Walk/walk_05.png",
+          "durationMs": 40,
+          "sha256": "2f82caec1df846a60612f385673754927133a6a2d47348e6085aa8c5accbadd2"
+        },
+        {
+          "file": "Animations/Walk/walk_06.png",
+          "durationMs": 40,
+          "sha256": "976c22e8ca336b511d68a23a1ddc437be6866e1061550e61c7bc7e6b9b330a9d"
+        },
+        {
+          "file": "Animations/Walk/walk_07.png",
+          "durationMs": 40,
+          "sha256": "9bed9094382da9cb3a250841c0bb43286a8fd89b37266720eafcb16262f855c9"
+        },
+        {
+          "file": "Animations/Walk/walk_08.png",
+          "durationMs": 40,
+          "sha256": "ee9aa1ae429efa0b6c8470a37947372fd40d59323bd3938334b0b4fc2126b049"
+        },
+        {
+          "file": "Animations/Walk/walk_09.png",
+          "durationMs": 40,
+          "sha256": "5bc327e1b28e773377b581e6180cecdc6d97f665b4e48d6f2ceaadb03642b196"
+        },
+        {
+          "file": "Animations/Walk/walk_10.png",
+          "durationMs": 40,
+          "sha256": "3ee5bb321783fd31594916af920dcfebd491822cd31cf62ac782b5d44bbb4f42"
+        },
+        {
+          "file": "Animations/Walk/walk_11.png",
+          "durationMs": 40,
+          "sha256": "78ddd674752a41c0dfd82068f7f1dd0d15d8529f534f361fc146c5ae7cb43805"
+        },
+        {
+          "file": "Animations/Walk/walk_12.png",
+          "durationMs": 40,
+          "sha256": "5e99b33e61c279bdf853f87288ae28ea97ec4bc54a00a1095c6eb7c0e1c83eec"
+        },
+        {
+          "file": "Animations/Walk/walk_13.png",
+          "durationMs": 40,
+          "sha256": "51987d7a6c07fc8d874a0a410a7bfaea993df88f82ea56582ccc5ac2b0579d15"
+        },
+        {
+          "file": "Animations/Walk/walk_14.png",
+          "durationMs": 40,
+          "sha256": "78f20180abb1dfd83d4b5cbecf45714d737ee3357a0092cb6231f71e4f832ffc"
+        },
+        {
+          "file": "Animations/Walk/walk_15.png",
+          "durationMs": 40,
+          "sha256": "7a183a0c0b8125cc168e15d246765b798840f3f83a2334a21e6b9a8fc4a9382a"
+        },
+        {
+          "file": "Animations/Walk/walk_16.png",
+          "durationMs": 40,
+          "sha256": "9e6ce34be3cf135870edeb1e9ff9011734fe9af1192bec90f8e67117831bbac7"
+        },
+        {
+          "file": "Animations/Walk/walk_17.png",
+          "durationMs": 40,
+          "sha256": "21bf3947dc8cbaff2fb81c9beaa07f697c9b5923431bdea2cff0a04c227cf424"
+        },
+        {
+          "file": "Animations/Walk/walk_18.png",
+          "durationMs": 40,
+          "sha256": "4d11467f25fe7c7827287025cc5a4e47d35fa67b5421312d3fd2fcc29de4ee95"
+        },
+        {
+          "file": "Animations/Walk/walk_19.png",
+          "durationMs": 40,
+          "sha256": "4f4e49761a3efca068e7a2510ad371122d005eb6052cbf07eb15feb2b5ac7b77"
+        },
+        {
+          "file": "Animations/Walk/walk_20.png",
+          "durationMs": 40,
+          "sha256": "f3639de16020f07219cba2f3e6067b47898c03b496b379904cffb84b77dec601"
+        },
+        {
+          "file": "Animations/Walk/walk_21.png",
+          "durationMs": 40,
+          "sha256": "91746144fdc8a52c3afa874b4ed8836d6a3b86f215d9ae85292c79e20bc2dba8"
+        },
+        {
+          "file": "Animations/Walk/walk_22.png",
+          "durationMs": 40,
+          "sha256": "4a7227f2045d873f28005923e0d1db42b1d9d2f2fbc462e282af5bfb224067e9"
+        },
+        {
+          "file": "Animations/Walk/walk_23.png",
+          "durationMs": 40,
+          "sha256": "a055eef3a4c366bd68f63466fb3ab1faf4402f2edf16eab87cf43c6b871fa10f"
+        },
+        {
+          "file": "Animations/Walk/walk_24.png",
+          "durationMs": 40,
+          "sha256": "124430fbde0d199cddeb699a8d5461f5c5027b1e5f0e625c70f6bff857272809"
+        },
+        {
+          "file": "Animations/Walk/walk_25.png",
+          "durationMs": 20,
+          "sha256": "e40e5fdd6ce8158757dee28063fb775cda8def586e4000c2bfac2889daa9c161"
+        },
+        {
+          "file": "Animations/Walk/walk_26.png",
+          "durationMs": 20,
+          "sha256": "6420478b793948e83c12f0b312e243dc9e3f9bf7013eabd20d36ef9958e6b81d"
+        },
+        {
+          "file": "Animations/Walk/walk_27.png",
+          "durationMs": 20,
+          "sha256": "dfd844872f34e687aa9d92016772dfba1c4a431e4c8ee6f9f058c9ac0ef9d184"
+        },
+        {
+          "file": "Animations/Walk/walk_28.png",
+          "durationMs": 20,
+          "sha256": "9dd9126b7eb5c77d682b077d2243de275816f8fbcdec321c10edfcbb53b3204f"
+        },
+        {
+          "file": "Animations/Walk/walk_29.png",
+          "durationMs": 20,
+          "sha256": "0dc0c393d8bf6f54e507d35a82cea386e24e84146928a2c6d8083a0468a5cea4"
+        },
+        {
+          "file": "Animations/Walk/walk_30.png",
+          "durationMs": 40,
+          "sha256": "202de46c0a58d9ca40750cddb5fe23d9e43bb8138054c33f4cb97fddcfd0463f"
+        },
+        {
+          "file": "Animations/Walk/walk_31.png",
+          "durationMs": 40,
+          "sha256": "bcd2290d7928f3feb08c18a68bdc06a5349ac10d904413c4edef4ed09cd7aa03"
+        },
+        {
+          "file": "Animations/Walk/walk_32.png",
+          "durationMs": 40,
+          "sha256": "24474e6f22778c79c4c0cbfe12ad6938e998cd4e2556aedd86e385b5fb0ef817"
+        },
+        {
+          "file": "Animations/Walk/walk_33.png",
+          "durationMs": 40,
+          "sha256": "3c266f20434e2ba330b87b31b3777626bc67ecbc685932af7b6e5b95af711009"
+        },
+        {
+          "file": "Animations/Walk/walk_34.png",
+          "durationMs": 40,
+          "sha256": "16fd0ca4dd83423a82fcc83bf6a6a6ddeb23ccf7ed0b237dcf54e7bd5e0fccc0"
+        },
+        {
+          "file": "Animations/Walk/walk_35.png",
+          "durationMs": 40,
+          "sha256": "2cbd8edd4503eb407640199f4170cf634ecb14b4b98ef4bdfb3dc80686304d8d"
+        },
+        {
+          "file": "Animations/Walk/walk_36.png",
+          "durationMs": 40,
+          "sha256": "b223d5958e8082f89c1fa56c174cac1c912f0cc0acd83af1be7f2399b9f6ead6"
+        }
+      ],
+      "originalParameters": "Animations/Walk/animation-manifest.json"
+    },
+    "pet": {
+      "folder": "Animations/Pet",
+      "frameCount": 32,
+      "canvas": {
+        "width": 320,
+        "height": 320
+      },
+      "pivot": {
+        "x": 160,
+        "y": 303
+      },
+      "cycleDurationMs": 2560,
+      "loop": true,
+      "frames": [
+        {
+          "file": "Animations/Pet/pet_01.png",
+          "durationMs": 80,
+          "sha256": "5b1f26a7c4aaef115a4f5823cd06ba73ba27615f7389fbec92539eb26f26ad8e"
+        },
+        {
+          "file": "Animations/Pet/pet_02.png",
+          "durationMs": 80,
+          "sha256": "f57ea5f22c7182df305461f37d590856d4a638bd00192c4d31c2c28bd19a7ce0"
+        },
+        {
+          "file": "Animations/Pet/pet_03.png",
+          "durationMs": 80,
+          "sha256": "9f57e3ad410f17cbbc2f730bdfd8b01376fa0b5176e5ac7a9f5f4c6871bab7ea"
+        },
+        {
+          "file": "Animations/Pet/pet_04.png",
+          "durationMs": 80,
+          "sha256": "997ee8bc560a3203966b58144a50f215a17f2fa4f3a1fd46fd5f1abda82f0526"
+        },
+        {
+          "file": "Animations/Pet/pet_05.png",
+          "durationMs": 80,
+          "sha256": "0b25b4f9752be02be3e2d26d4088fcdc0178004c891b38742b5707fb75242147"
+        },
+        {
+          "file": "Animations/Pet/pet_06.png",
+          "durationMs": 80,
+          "sha256": "a35b8912cad82bee6eb6450db6b965613e7239040e85e94ff2814a42e6426f50"
+        },
+        {
+          "file": "Animations/Pet/pet_07.png",
+          "durationMs": 80,
+          "sha256": "5b15e186d538ce78a7bc58ca3aa63a32d8852911157d0cf6705943e562c9752a"
+        },
+        {
+          "file": "Animations/Pet/pet_08.png",
+          "durationMs": 80,
+          "sha256": "489a1ef107ac0bd5a9102c2df86d660cc980766fbb86d5540827e134745747bf"
+        },
+        {
+          "file": "Animations/Pet/pet_09.png",
+          "durationMs": 80,
+          "sha256": "1c3a304d7f0ab0fdc2eb0aee0213b2b05c3cd536b800e86e005fcd862bb4095e"
+        },
+        {
+          "file": "Animations/Pet/pet_10.png",
+          "durationMs": 80,
+          "sha256": "cc2185b5a2a237fb2dbf41b1be408f3136247afa82fae578086f7760c8f4c3c4"
+        },
+        {
+          "file": "Animations/Pet/pet_11.png",
+          "durationMs": 80,
+          "sha256": "4462c2981e598b1d2c0d4c795bdc60728aebc617b2a861702d26469ac4b150cc"
+        },
+        {
+          "file": "Animations/Pet/pet_12.png",
+          "durationMs": 80,
+          "sha256": "5327e9e1d7996064fc9538bf52a8a792da166e9c3e4c9d49f87219ed7f6d9599"
+        },
+        {
+          "file": "Animations/Pet/pet_13.png",
+          "durationMs": 80,
+          "sha256": "1d04a7ea29edd18910ce1e664b9cd7d2fed2694af00a495e4601d2bb03e86ea8"
+        },
+        {
+          "file": "Animations/Pet/pet_14.png",
+          "durationMs": 80,
+          "sha256": "d966c85611863b68308953444fbc118afda404e5b566b4c32902a5419e87a267"
+        },
+        {
+          "file": "Animations/Pet/pet_15.png",
+          "durationMs": 80,
+          "sha256": "aa314bc4d71da786591709a50a9f7afcf98d8084e26e5ec8141fd3fba206f540"
+        },
+        {
+          "file": "Animations/Pet/pet_16.png",
+          "durationMs": 80,
+          "sha256": "d99d095a9ca118fc903842e8d0b4ae9a508f3d9261c57730b3b2ab0647a9f41a"
+        },
+        {
+          "file": "Animations/Pet/pet_17.png",
+          "durationMs": 80,
+          "sha256": "3895bcddd51a04d4e5f3240e49cd4f15ab5daf54b1e2a342acf3aae44b7e8e77"
+        },
+        {
+          "file": "Animations/Pet/pet_18.png",
+          "durationMs": 80,
+          "sha256": "9bd5274355f8b02c166eddf3eff562476ed6f9539525f73241dacf83a67df9d8"
+        },
+        {
+          "file": "Animations/Pet/pet_19.png",
+          "durationMs": 80,
+          "sha256": "7bd68228a510dfaf7d61b33c2432bad3c3f9dcc3fbfe127d1ec06c4d99ead06d"
+        },
+        {
+          "file": "Animations/Pet/pet_20.png",
+          "durationMs": 80,
+          "sha256": "1b4778684dc32c9ac4d31d86da329b41aaa92b79fb6ba09dcad5b868bf6e02b6"
+        },
+        {
+          "file": "Animations/Pet/pet_21.png",
+          "durationMs": 80,
+          "sha256": "8017001a93816d614e8a06abdd2116b8c99307c237a8484ef3bd38596226d6ef"
+        },
+        {
+          "file": "Animations/Pet/pet_22.png",
+          "durationMs": 80,
+          "sha256": "5d21a64067f5009da483cc999bd2ec7bde16bab6e9fa77547563c9c88cd33bd6"
+        },
+        {
+          "file": "Animations/Pet/pet_23.png",
+          "durationMs": 80,
+          "sha256": "0a3714fac3c33f83176cf5a1953a68a4706b3c47e79ad6f4d37c0ff299774e3f"
+        },
+        {
+          "file": "Animations/Pet/pet_24.png",
+          "durationMs": 80,
+          "sha256": "73dfc929624853a890c81e68777a3ecd5d9f61613d5c9784c64806bfc515ae90"
+        },
+        {
+          "file": "Animations/Pet/pet_25.png",
+          "durationMs": 80,
+          "sha256": "69114dcba3b3885064040efbe4926557f57e35ca1dcfca070d9bc21b1b94339e"
+        },
+        {
+          "file": "Animations/Pet/pet_26.png",
+          "durationMs": 80,
+          "sha256": "118618e2642b6e24c96da9134305b13ca9485c65089d21ffdf137832099699a8"
+        },
+        {
+          "file": "Animations/Pet/pet_27.png",
+          "durationMs": 80,
+          "sha256": "90319e0b34914cf0277aec0208894965aa7f646cd0787f41b08cd3c0f462a214"
+        },
+        {
+          "file": "Animations/Pet/pet_28.png",
+          "durationMs": 80,
+          "sha256": "e1d115d96d834bb080eed14b5fc6717dd92cb88d9edbb032fb2397129259a857"
+        },
+        {
+          "file": "Animations/Pet/pet_29.png",
+          "durationMs": 80,
+          "sha256": "5b1f26a7c4aaef115a4f5823cd06ba73ba27615f7389fbec92539eb26f26ad8e"
+        },
+        {
+          "file": "Animations/Pet/pet_30.png",
+          "durationMs": 80,
+          "sha256": "5b1f26a7c4aaef115a4f5823cd06ba73ba27615f7389fbec92539eb26f26ad8e"
+        },
+        {
+          "file": "Animations/Pet/pet_31.png",
+          "durationMs": 80,
+          "sha256": "5b1f26a7c4aaef115a4f5823cd06ba73ba27615f7389fbec92539eb26f26ad8e"
+        },
+        {
+          "file": "Animations/Pet/pet_32.png",
+          "durationMs": 80,
+          "sha256": "5b1f26a7c4aaef115a4f5823cd06ba73ba27615f7389fbec92539eb26f26ad8e"
+        }
+      ],
+      "originalParameters": "Animations/Pet/animation-manifest.json"
+    }
+  }
+}

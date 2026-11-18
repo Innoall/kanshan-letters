@@ -1,0 +1,47 @@
+{
+  "source_url": "https://developer-cdn.zhihu.com/zhihu-cli/releases/stable/skill/zhihu-cli-skill.zip",
+  "official_link_page": "https://hackathon-s3.event.zhihu.com/",
+  "retrieved_at_utc": "2026-11-17T15:39:36.138831+00:00",
+  "archive_sha256": "33c3925c0c3eb17a6365ca2a97365196a5078848e7e536eb89ae70916ec495f2",
+  "archive_bytes": 107317,
+  "zip_integrity_verified": true,
+  "mode": "reference only; skill not installed or executed",
+  "files": [
+    {
+      "archive_path": "zhihu/references/oauth.md",
+      "local_file": "oauth.md",
+      "sha256": "80dd043541be3379ef8e450615916d5fb305e3193d3a13c563df65efec710803",
+      "bytes": 7327
+    },
+    {
+      "archive_path": "zhihu/references/hackathon-oauth.md",
+      "local_file": "hackathon-oauth.md",
+      "sha256": "fb81bbcbf65103853405683e7a634b56bc4fa0ae1d8075c74200f109f31914db",
+      "bytes": 4239
+    },
+    {
+      "archive_path": "zhihu/references/hackathon-user-profile-api.md",
+      "local_file": "hackathon-user-profile-api.md",
+      "sha256": "1056edb597d0dfddae1916a3727ca01db40bf8009339c384048cc71df4750528",
+      "bytes": 3258
+    },
+    {
+      "archive_path": "zhihu/references/hackathon.md",
+      "local_file": "hackathon.md",
+      "sha256": "9718d529282eb3c0aacb5688265913afdb5d7b68f02d9219e153ab0223dfb6af",
+      "bytes": 11923
+    },
+    {
+      "archive_path": "zhihu/references/open-platform.md",
+      "local_file": "open-platform.md",
+      "sha256": "2c9a3028bc396a9cbfe3c23fcfc1becdc8be7c6d2af3c3c46b7e5477e87b34eb",
+      "bytes": 3344
+    },
+    {
+      "archive_path": "zhihu/references/http-api.md",
+      "local_file": "http-api.md",
+      "sha256": "d43e98da219818392eaf2295265b1fb2f0b8e955534cb149726363967372bb65",
+      "bytes": 31524
+    }
+  ]
+}

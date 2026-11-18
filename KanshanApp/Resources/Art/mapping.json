@@ -1,0 +1,1835 @@
+{
+  "version": 1,
+  "source_inventory": "resources/figma-reference/assets/index.json",
+  "bbox_convention": "[left, top, right-exclusive, bottom-exclusive], original image pixels",
+  "source_image_count": 60,
+  "named_image_count": 61,
+  "room_background_contains_character": false,
+  "room_background_contains_furniture": true,
+  "room_base_contains_character": false,
+  "room_base_contains_furniture": false,
+  "missing_destination_art": [
+    "photo_swiss"
+  ],
+  "outfits_are_static": true,
+  "assets": {
+    "photo_dali": {
+      "source": "resources/figma-reference/assets/65d00b6f207612769c03cf4b11737ab571ca84a8.jpg",
+      "source_internal_path": "images/65d00b6f207612769c03cf4b11737ab571ca84a8",
+      "file": "KanshanApp/Resources/Art/photo_dali.jpg",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/photo_dali.imageset/photo_dali.jpg",
+      "bytes": 156212,
+      "sha256": "adb38efe2ef73629093f7c1ce47edb045b0d49451759d015c960a70a688f3e21",
+      "note": "Lakeside travel photograph used for Dali.",
+      "width": 1200,
+      "height": 700,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1200,
+        700
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1200,
+        700
+      ]
+    },
+    "photo_mohe": {
+      "source": "resources/figma-reference/assets/b862e86ae93460b84088ef37c9bac6550d458fdb.jpg",
+      "source_internal_path": "images/b862e86ae93460b84088ef37c9bac6550d458fdb",
+      "file": "KanshanApp/Resources/Art/photo_mohe.jpg",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/photo_mohe.imageset/photo_mohe.jpg",
+      "bytes": 112167,
+      "sha256": "1ea5168bd44d6d915d4097407f41d3a8c8e3d21c68106d6854eb94369c00b71a",
+      "note": "Aurora travel photograph used for Mohe.",
+      "width": 1000,
+      "height": 620,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1000,
+        620
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1000,
+        620
+      ]
+    },
+    "photo_temple_island": {
+      "source": "resources/figma-reference/assets/2868eb7e21440fde863d623f41964c89f07c5fcc.jpg",
+      "source_internal_path": "images/2868eb7e21440fde863d623f41964c89f07c5fcc",
+      "file": "KanshanApp/Resources/Art/photo_temple_island.jpg",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/photo_temple_island.imageset/photo_temple_island.jpg",
+      "bytes": 86427,
+      "sha256": "d5f4ae8df1f0f32c9b2f239602c4597153ed4a361df17243e735c515fa3d6a04",
+      "note": "Temple on an island; no unsupported destination attribution.",
+      "width": 800,
+      "height": 460,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        800,
+        460
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        800,
+        460
+      ]
+    },
+    "cushion": {
+      "source": "resources/figma-reference/assets/544d66d6d504ae805b69203c1c2cf3d4b4576711.png",
+      "source_internal_path": "images/544d66d6d504ae805b69203c1c2cf3d4b4576711",
+      "file": "KanshanApp/Resources/Art/cushion.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/cushion.imageset/cushion.png",
+      "bytes": 37492,
+      "sha256": "89d8373e4783ed1fdae3547d3d84072287017f74f85551a97ada956ad1ca2157",
+      "note": "Separate blue floor cushion.",
+      "width": 265,
+      "height": 140,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        9,
+        4,
+        255,
+        126
+      ],
+      "alpha_bbox_at_128": [
+        9,
+        4,
+        255,
+        126
+      ]
+    },
+    "room_base": {
+      "source": "resources/figma-reference/assets/6693d2e224f1ec2ee3998f7a7a9095ea237acecd.png",
+      "source_internal_path": "images/6693d2e224f1ec2ee3998f7a7a9095ea237acecd",
+      "file": "KanshanApp/Resources/Art/room_base.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_base.imageset/room_base.png",
+      "bytes": 2642682,
+      "sha256": "7278e6ea62d378f40e0931c3e9961df4735b4f8692c2382ee9ae49d7d169ed22",
+      "note": "Empty full-height ice room, no furniture or character.",
+      "width": 1170,
+      "height": 2532,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1170,
+        2532
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1170,
+        2532
+      ]
+    },
+    "fireplace": {
+      "source": "resources/figma-reference/assets/eba89ce0cdcead0ac19fd2d8cb845908fa1afcb9.png",
+      "source_internal_path": "images/eba89ce0cdcead0ac19fd2d8cb845908fa1afcb9",
+      "file": "KanshanApp/Resources/Art/fireplace.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/fireplace.imageset/fireplace.png",
+      "bytes": 75349,
+      "sha256": "b00f6a475b4b672ef00d87c2b208806f8280d5b96e2c5788c33712f775925a39",
+      "note": "Separate stove with chimney.",
+      "width": 154,
+      "height": 427,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        154,
+        427
+      ],
+      "alpha_bbox_at_128": [
+        1,
+        1,
+        154,
+        426
+      ]
+    },
+    "outfit_hat": {
+      "source": "resources/figma-reference/assets/bd624f7599109d96920caba3c9e6ba19409611e1.png",
+      "source_internal_path": "images/bd624f7599109d96920caba3c9e6ba19409611e1",
+      "file": "KanshanApp/Resources/Art/outfit_hat.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_hat.imageset/outfit_hat.png",
+      "bytes": 1050946,
+      "sha256": "79e543f3061084ebce2d473a97c93b7bacf36b27e22dd69e978707eced16f504",
+      "note": "Blue knit hat, static transparent accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        19,
+        1236,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        143,
+        122,
+        1100,
+        1162
+      ]
+    },
+    "outfit_goggles": {
+      "source": "resources/figma-reference/assets/e469a0289ec73df08f2dcc098867083ff7874433.png",
+      "source_internal_path": "images/e469a0289ec73df08f2dcc098867083ff7874433",
+      "file": "KanshanApp/Resources/Art/outfit_goggles.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_goggles.imageset/outfit_goggles.png",
+      "bytes": 717655,
+      "sha256": "b4cad71e2040f9062ee853399a30fd9fde0756d15cc840a72979b97cf978570d",
+      "note": "Yellow snow goggles, static transparent accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        17,
+        18,
+        1232,
+        1198
+      ],
+      "alpha_bbox_at_128": [
+        77,
+        411,
+        1178,
+        898
+      ]
+    },
+    "food_fish": {
+      "source": "resources/figma-reference/assets/1778222654b538c838188a72c0cb7c6856671753.png",
+      "source_internal_path": "images/1778222654b538c838188a72c0cb7c6856671753",
+      "file": "KanshanApp/Resources/Art/food_fish.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_fish.imageset/food_fish.png",
+      "bytes": 833032,
+      "sha256": "8584e6c377663d176790568d5084838c1a90eb7cdc20d7dcc01f98821d1197bc",
+      "note": "Two dried fish.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        19,
+        1224,
+        1230
+      ],
+      "alpha_bbox_at_128": [
+        101,
+        229,
+        1163,
+        1001
+      ]
+    },
+    "door": {
+      "source": "resources/figma-reference/assets/92b70868e87280a43563d7bc716492441f842e82.png",
+      "source_internal_path": "images/92b70868e87280a43563d7bc716492441f842e82",
+      "file": "KanshanApp/Resources/Art/door.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/door.imageset/door.png",
+      "bytes": 88331,
+      "sha256": "d376ee75acee1305c26794af0883c770c12332bb0ca9a59c6fd03f2cb3220f75",
+      "note": "Separate blue arched door.",
+      "width": 205,
+      "height": 319,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        205,
+        319
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        205,
+        319
+      ]
+    },
+    "outfit_gloves": {
+      "source": "resources/figma-reference/assets/9e06c6a7373d7820c00934657207be2ddd6be77b.png",
+      "source_internal_path": "images/9e06c6a7373d7820c00934657207be2ddd6be77b",
+      "file": "KanshanApp/Resources/Art/outfit_gloves.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_gloves.imageset/outfit_gloves.png",
+      "bytes": 1029768,
+      "sha256": "3af2b30afb89e461d3e2c55745c393374f6796c15211b7cd7627cad7b368e65c",
+      "note": "Blue mittens, static transparent accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1209,
+        1214
+      ],
+      "alpha_bbox_at_128": [
+        53,
+        256,
+        1201,
+        1010
+      ]
+    },
+    "food_pie": {
+      "source": "resources/figma-reference/assets/835164b6d4e01f6f226139835f6d139deb354a4b.png",
+      "source_internal_path": "images/835164b6d4e01f6f226139835f6d139deb354a4b",
+      "file": "KanshanApp/Resources/Art/food_pie.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_pie.imageset/food_pie.png",
+      "bytes": 944747,
+      "sha256": "5f3ceed8274f8ec40a09b150ffdb76b4db3672f94c1bad714f958824bff56425",
+      "note": "Pie slice.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        33,
+        1246,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        145,
+        209,
+        1155,
+        1047
+      ]
+    },
+    "lamp": {
+      "source": "resources/figma-reference/assets/908991de1ff09ee1d07d1c2e6646086a19532599.png",
+      "source_internal_path": "images/908991de1ff09ee1d07d1c2e6646086a19532599",
+      "file": "KanshanApp/Resources/Art/lamp.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/lamp.imageset/lamp.png",
+      "bytes": 18125,
+      "sha256": "508fe6b7559a71d597c31c00d282dd17cc94df8b0c1b9386a949cc0dda809d79",
+      "note": "Pendant lamp including suspension wire.",
+      "width": 106,
+      "height": 485,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        106,
+        485
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        106,
+        485
+      ]
+    },
+    "carpet": {
+      "source": "resources/figma-reference/assets/d97fe5f62b45d0e741ae4526c833970b28e151e1.png",
+      "source_internal_path": "images/d97fe5f62b45d0e741ae4526c833970b28e151e1",
+      "file": "KanshanApp/Resources/Art/carpet.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/carpet.imageset/carpet.png",
+      "bytes": 107981,
+      "sha256": "67560ef92703b5bf6012365414af9dbe8be49f8f71d4bc3a829d53468da9e650",
+      "note": "Blue oval carpet.",
+      "width": 694,
+      "height": 310,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        4,
+        4,
+        689,
+        307
+      ],
+      "alpha_bbox_at_128": [
+        4,
+        4,
+        689,
+        307
+      ]
+    },
+    "room_light_halo": {
+      "source": "resources/figma-reference/assets/f9d15eed6961e9b3acf21c0f87a9d14c0963e2ce.png",
+      "source_internal_path": "images/f9d15eed6961e9b3acf21c0f87a9d14c0963e2ce",
+      "file": "KanshanApp/Resources/Art/room_light_halo.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_light_halo.imageset/room_light_halo.png",
+      "bytes": 6954,
+      "sha256": "3340c3776957506f92ecc3ceaf1fff7c1ebec53d8cd72f0c844281b3d5b81aa4",
+      "note": "Soft transparent horizontal warm light halo.",
+      "width": 340,
+      "height": 130,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        43
+      ],
+      "alpha_bbox": [
+        3,
+        3,
+        295,
+        117
+      ],
+      "alpha_bbox_at_128": null
+    },
+    "character_standing_small": {
+      "source": "resources/figma-reference/assets/c5b75e98a8106bad22e74d2d55c1e696ee4bb46d.png",
+      "source_internal_path": "images/c5b75e98a8106bad22e74d2d55c1e696ee4bb46d",
+      "file": "KanshanApp/Resources/Art/character_standing_small.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_standing_small.imageset/character_standing_small.png",
+      "bytes": 58279,
+      "sha256": "103c0ef9d6b90fd577e90e549d50104b6b569f19b796d70c70bd02396bc4da35",
+      "note": "Small bare character source.",
+      "width": 287,
+      "height": 344,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        14,
+        16,
+        259,
+        329
+      ],
+      "alpha_bbox_at_128": [
+        61,
+        28,
+        224,
+        327
+      ]
+    },
+    "food_nuts": {
+      "source": "resources/figma-reference/assets/7fe381f107716cf57975185ec1f9524cd3e40049.png",
+      "source_internal_path": "images/7fe381f107716cf57975185ec1f9524cd3e40049",
+      "file": "KanshanApp/Resources/Art/food_nuts.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_nuts.imageset/food_nuts.png",
+      "bytes": 911006,
+      "sha256": "bb2bc0cad83939fb436e0d63313afb97f948d0c86ffda02b79c1be8d5659dc7d",
+      "note": "Nuts in shells.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1226,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        128,
+        245,
+        1102,
+        1051
+      ]
+    },
+    "bookshelf": {
+      "source": "resources/figma-reference/assets/1fee7f6890b3fa5d3562c3d301551da786de2370.png",
+      "source_internal_path": "images/1fee7f6890b3fa5d3562c3d301551da786de2370",
+      "file": "KanshanApp/Resources/Art/bookshelf.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/bookshelf.imageset/bookshelf.png",
+      "bytes": 44700,
+      "sha256": "da86df16c977ae0a356a43bf1a782a471bcd7a41ece90dca1bf68c01f2de0682",
+      "note": "Wall shelf with books and storage box.",
+      "width": 244,
+      "height": 141,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        244,
+        141
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        244,
+        141
+      ]
+    },
+    "room_light_glow": {
+      "source": "resources/figma-reference/assets/a29d6fd6d4c2ce4b4a1112a91ac1131b7c070cfc.png",
+      "source_internal_path": "images/a29d6fd6d4c2ce4b4a1112a91ac1131b7c070cfc",
+      "file": "KanshanApp/Resources/Art/room_light_glow.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_light_glow.imageset/room_light_glow.png",
+      "bytes": 42927,
+      "sha256": "09b0763cad9a09b9f636ef6af7c5a167e979979b727fe5221ab3ff26f072912f",
+      "note": "Soft transparent vertical warm light glow.",
+      "width": 520,
+      "height": 650,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        119
+      ],
+      "alpha_bbox": [
+        40,
+        67,
+        485,
+        594
+      ],
+      "alpha_bbox_at_128": null
+    },
+    "display_shelf": {
+      "source": "resources/figma-reference/assets/cda018afb154af2287cd07555404a46e444707c6.png",
+      "source_internal_path": "images/cda018afb154af2287cd07555404a46e444707c6",
+      "file": "KanshanApp/Resources/Art/display_shelf.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/display_shelf.imageset/display_shelf.png",
+      "bytes": 46758,
+      "sha256": "1eb1d5fc78475fc01b9520700bd890d6b6088b3b009ccc21ba7151ac88b0c14a",
+      "note": "Wall shelf with mountain ornaments.",
+      "width": 273,
+      "height": 125,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        273,
+        125
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        273,
+        124
+      ]
+    },
+    "photo_kamakura": {
+      "source": "resources/figma-reference/assets/79c65e3eebe65d7388ba0dea279c2a9a048b3f6e.jpg",
+      "source_internal_path": "images/79c65e3eebe65d7388ba0dea279c2a9a048b3f6e",
+      "file": "KanshanApp/Resources/Art/photo_kamakura.jpg",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/photo_kamakura.imageset/photo_kamakura.jpg",
+      "bytes": 60984,
+      "sha256": "d543c66db1b87baac4b95a526e5da8923d4acb39d9aabfc0d2627f6d851728b8",
+      "note": "Seaside travel photograph used for Kamakura.",
+      "width": 800,
+      "height": 480,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        800,
+        480
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        800,
+        480
+      ]
+    },
+    "character_standing_tall": {
+      "source": "resources/figma-reference/assets/491577cd9cd075374950e0d1a940f29b1a3427a9.png",
+      "source_internal_path": "images/491577cd9cd075374950e0d1a940f29b1a3427a9",
+      "file": "KanshanApp/Resources/Art/character_standing_tall.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_standing_tall.imageset/character_standing_tall.png",
+      "bytes": 613813,
+      "sha256": "44233edbe4e436277074f4450062ffb1c5fc8275db0a0920b7e4c013afba28a4",
+      "note": "Tall bare character source.",
+      "width": 655,
+      "height": 1197,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        655,
+        1197
+      ],
+      "alpha_bbox_at_128": [
+        1,
+        1,
+        654,
+        1196
+      ]
+    },
+    "ladder": {
+      "source": "resources/figma-reference/assets/c657008425191d7b5f3a388e7ac0511db8a39790.png",
+      "source_internal_path": "images/c657008425191d7b5f3a388e7ac0511db8a39790",
+      "file": "KanshanApp/Resources/Art/ladder.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/ladder.imageset/ladder.png",
+      "bytes": 95012,
+      "sha256": "c91f7539045ec7dd541ca55278e4a6d4f95aab89fc692212b89300c48b957446",
+      "note": "Separate ladder.",
+      "width": 276,
+      "height": 653,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        276,
+        653
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        1,
+        276,
+        653
+      ]
+    },
+    "desk": {
+      "source": "resources/figma-reference/assets/5c3a92e00f8ffb1bf0cff6a79fe86bd4c73c75bb.png",
+      "source_internal_path": "images/5c3a92e00f8ffb1bf0cff6a79fe86bd4c73c75bb",
+      "file": "KanshanApp/Resources/Art/desk.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/desk.imageset/desk.png",
+      "bytes": 119385,
+      "sha256": "3fdb6e6ef64aa0f2d0e593e21b709fd78266f447182d99bb294a1b8fb723baae",
+      "note": "Desk with map, stool, and backpack.",
+      "width": 286,
+      "height": 287,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        3,
+        3,
+        284,
+        280
+      ],
+      "alpha_bbox_at_128": [
+        4,
+        4,
+        284,
+        280
+      ]
+    },
+    "boots": {
+      "source": "resources/figma-reference/assets/7154e655b0e82620284a9a1da29c99cbd03ca7ce.png",
+      "source_internal_path": "images/7154e655b0e82620284a9a1da29c99cbd03ca7ce",
+      "file": "KanshanApp/Resources/Art/boots.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/boots.imageset/boots.png",
+      "bytes": 23878,
+      "sha256": "d811ef18f29ad34b9378363acc8a3f077d1a933babad62d889c46103df8e6a47",
+      "note": "Boots and doormat.",
+      "width": 210,
+      "height": 98,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        3,
+        5,
+        206,
+        96
+      ],
+      "alpha_bbox_at_128": [
+        3,
+        5,
+        206,
+        96
+      ]
+    },
+    "food_bowl": {
+      "source": "resources/figma-reference/assets/5b554e065cc7c83555f945f8f1e46f7020955009.png",
+      "source_internal_path": "images/5b554e065cc7c83555f945f8f1e46f7020955009",
+      "file": "KanshanApp/Resources/Art/food_bowl.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_bowl.imageset/food_bowl.png",
+      "bytes": 45500,
+      "sha256": "6133e9fc8af018c27d8f45fee96e9e665ae96ad4b3b29321d51954fb71408c29",
+      "note": "Bowl on a low stool.",
+      "width": 185,
+      "height": 230,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        6,
+        4,
+        178,
+        205
+      ],
+      "alpha_bbox_at_128": [
+        6,
+        4,
+        178,
+        205
+      ]
+    },
+    "window_day": {
+      "source": "resources/figma-reference/assets/b3a69fd65b9ad52ab9c4295f13d2424420c9c37e.png",
+      "source_internal_path": "images/b3a69fd65b9ad52ab9c4295f13d2424420c9c37e",
+      "file": "KanshanApp/Resources/Art/window_day.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/window_day.imageset/window_day.png",
+      "bytes": 151403,
+      "sha256": "25dc3e41e45682c090e9d34a4d295947bbfaf4d265e06060acf20a530a28a3b3",
+      "note": "Light snowy round window.",
+      "width": 329,
+      "height": 336,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        329,
+        336
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        329,
+        336
+      ]
+    },
+    "bench": {
+      "source": "resources/figma-reference/assets/d771b4ca7f050a477bb40614c6646b46cce9410a.png",
+      "source_internal_path": "images/d771b4ca7f050a477bb40614c6646b46cce9410a",
+      "file": "KanshanApp/Resources/Art/bench.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/bench.imageset/bench.png",
+      "bytes": 43549,
+      "sha256": "351f033bb4832517b9dbe06e8df791cd5c2ac140a504522325376b7d2f688906",
+      "note": "Low wooden bench with folded blanket.",
+      "width": 240,
+      "height": 139,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        240,
+        139
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        240,
+        139
+      ]
+    },
+    "character_standing_compact": {
+      "source": "resources/figma-reference/assets/418cf8d5750691d66b2d36c8c8e51e5a66eaeb79.png",
+      "source_internal_path": "images/418cf8d5750691d66b2d36c8c8e51e5a66eaeb79",
+      "file": "KanshanApp/Resources/Art/character_standing_compact.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_standing_compact.imageset/character_standing_compact.png",
+      "bytes": 39633,
+      "sha256": "994689e241f4e11043d3e46313344c9b9ccdab8cc40c9a0fbb347de9dd68d727",
+      "note": "Tightly cropped 153x280 bare character.",
+      "width": 153,
+      "height": 280,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        153,
+        280
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        153,
+        280
+      ]
+    },
+    "calendar": {
+      "source": "resources/figma-reference/assets/4b3feed054a66f28e30e1b2a92afdff11a3cf804.png",
+      "source_internal_path": "images/4b3feed054a66f28e30e1b2a92afdff11a3cf804",
+      "file": "KanshanApp/Resources/Art/calendar.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/calendar.imageset/calendar.png",
+      "bytes": 48896,
+      "sha256": "3dc08109d56db5f07d13ea056c49c7b0edfec52cd859d0152fd38e6298b6ad24",
+      "note": "Wall calendar and paper notes.",
+      "width": 225,
+      "height": 170,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        225,
+        170
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        225,
+        170
+      ]
+    },
+    "room_night_overlay": {
+      "source": "resources/figma-reference/assets/448e19f894f1c73dd126b1b7a3a545fc43164b27.png",
+      "source_internal_path": "images/448e19f894f1c73dd126b1b7a3a545fc43164b27",
+      "file": "KanshanApp/Resources/Art/room_night_overlay.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_night_overlay.imageset/room_night_overlay.png",
+      "bytes": 206465,
+      "sha256": "1606b6c9e8977885eb60f7ca2583896508cf61a1243b228519dd50ee7d4c3b13",
+      "note": "Full-height translucent blue snow/night overlay.",
+      "width": 1170,
+      "height": 2532,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        10,
+        107
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1170,
+        2532
+      ],
+      "alpha_bbox_at_128": null
+    },
+    "character_sweater": {
+      "source": "resources/figma-reference/assets/45134fc729a0bb67a0bbc617112af5d1ff26be32.png",
+      "source_internal_path": "images/45134fc729a0bb67a0bbc617112af5d1ff26be32",
+      "file": "KanshanApp/Resources/Art/character_sweater.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_sweater.imageset/character_sweater.png",
+      "bytes": 1436875,
+      "sha256": "65f6d04d89e960940329fbf677752c33ee2a768fb8be91fa9da9e8eb5e83553e",
+      "note": "Static character wearing the knit sweater.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        1,
+        910,
+        1679
+      ],
+      "alpha_bbox_at_128": [
+        8,
+        11,
+        904,
+        1672
+      ]
+    },
+    "window_night": {
+      "source": "resources/figma-reference/assets/0a4286294bae59702c318b383c9db4dc874a5afb.png",
+      "source_internal_path": "images/0a4286294bae59702c318b383c9db4dc874a5afb",
+      "file": "KanshanApp/Resources/Art/window_night.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/window_night.imageset/window_night.png",
+      "bytes": 139552,
+      "sha256": "27df84afba7a93a64b761dbdfb83eec16b0fb360a391297f4d08b0d1a67a9c02",
+      "note": "Dark snowy round window.",
+      "width": 329,
+      "height": 336,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        329,
+        336
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        329,
+        336
+      ]
+    },
+    "character_goggles": {
+      "source": "resources/figma-reference/assets/68d09dcb5157c9c7472b92e22d6e7ae0531d3ff2.png",
+      "source_internal_path": "images/68d09dcb5157c9c7472b92e22d6e7ae0531d3ff2",
+      "file": "KanshanApp/Resources/Art/character_goggles.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_goggles.imageset/character_goggles.png",
+      "bytes": 1377872,
+      "sha256": "738be82f959acf8faaedb5434c81c701d12d67338f4b6249a04fa450551a7996",
+      "note": "Static character wearing snow goggles.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        927,
+        1695
+      ],
+      "alpha_bbox_at_128": [
+        8,
+        2,
+        917,
+        1691
+      ]
+    },
+    "character_hat": {
+      "source": "resources/figma-reference/assets/e08dbe2455f8374600e2e45044a37f879dd52c86.png",
+      "source_internal_path": "images/e08dbe2455f8374600e2e45044a37f879dd52c86",
+      "file": "KanshanApp/Resources/Art/character_hat.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_hat.imageset/character_hat.png",
+      "bytes": 1100236,
+      "sha256": "b01ef5c1f80cadc31c72632164db093584168ecce50422ba30b61d85c7d64b51",
+      "note": "Static character wearing blue knit hat.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        22,
+        906,
+        1643
+      ],
+      "alpha_bbox_at_128": [
+        57,
+        26,
+        851,
+        1634
+      ]
+    },
+    "outfit_star": {
+      "source": "resources/figma-reference/assets/86b4b41cbd6f296e43835468d15e0dc61724873c.png",
+      "source_internal_path": "images/86b4b41cbd6f296e43835468d15e0dc61724873c",
+      "file": "KanshanApp/Resources/Art/outfit_star.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_star.imageset/outfit_star.png",
+      "bytes": 588724,
+      "sha256": "75194c13b7055c509a4b80fd7f340a9103503b5dfda5433b7bcc0c215f72cc7a",
+      "note": "Yellow star hair clip, static accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        25,
+        1206,
+        1228
+      ],
+      "alpha_bbox_at_128": [
+        105,
+        385,
+        1148,
+        919
+      ]
+    },
+    "character_scarf": {
+      "source": "resources/figma-reference/assets/672827387dfe1dae6b107c9c65d745c8e9e17655.png",
+      "source_internal_path": "images/672827387dfe1dae6b107c9c65d745c8e9e17655",
+      "file": "KanshanApp/Resources/Art/character_scarf.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_scarf.imageset/character_scarf.png",
+      "bytes": 1209816,
+      "sha256": "4b6304a8642a6f0d088ed592b1b36245379e3e98dfc2c152b54ad7ecbeb1fbef",
+      "note": "Static character wearing red scarf.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        881,
+        1657
+      ],
+      "alpha_bbox_at_128": [
+        54,
+        98,
+        878,
+        1615
+      ]
+    },
+    "outfit_bandana": {
+      "source": "resources/figma-reference/assets/5b71174b69cbdfb2ab36b43d12a9457b7b1812a7.png",
+      "source_internal_path": "images/5b71174b69cbdfb2ab36b43d12a9457b7b1812a7",
+      "file": "KanshanApp/Resources/Art/outfit_bandana.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_bandana.imageset/outfit_bandana.png",
+      "bytes": 1176895,
+      "sha256": "657f2412e3f09213cfa77f8d4c382ab3933afefc72e18dab0d32db795b93c4c1",
+      "note": "Blue tie-dye bandana, static accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        114,
+        19,
+        1186,
+        1196
+      ],
+      "alpha_bbox_at_128": [
+        120,
+        135,
+        1110,
+        1130
+      ]
+    },
+    "outfit_scarf_red": {
+      "source": "resources/figma-reference/assets/84fed5521023f62277c62f5f28a48339ccabca50.png",
+      "source_internal_path": "images/84fed5521023f62277c62f5f28a48339ccabca50",
+      "file": "KanshanApp/Resources/Art/outfit_scarf_red.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_scarf_red.imageset/outfit_scarf_red.png",
+      "bytes": 1013757,
+      "sha256": "cf0b69f9fdf4ccc0bd6a417a156ec26d71e69c58783161936a4effef99731483",
+      "note": "Red scarf, static transparent accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        4,
+        1214,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        195,
+        164,
+        1029,
+        1135
+      ]
+    },
+    "outfit_sweater": {
+      "source": "resources/figma-reference/assets/f5e4f67bd869fe864bf4e3d2f8ae4e3e514aa0b0.png",
+      "source_internal_path": "images/f5e4f67bd869fe864bf4e3d2f8ae4e3e514aa0b0",
+      "file": "KanshanApp/Resources/Art/outfit_sweater.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_sweater.imageset/outfit_sweater.png",
+      "bytes": 1171458,
+      "sha256": "eb52d42826251c2bd4ce001441010449faa61cb03786aa68455e66459722f497",
+      "note": "Cream patterned sweater, static accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1230,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        100,
+        196,
+        1149,
+        1108
+      ]
+    },
+    "food_bento": {
+      "source": "resources/figma-reference/assets/ee6ab52e594dd8fbe930c9ab5881c0081dfc00f7.png",
+      "source_internal_path": "images/ee6ab52e594dd8fbe930c9ab5881c0081dfc00f7",
+      "file": "KanshanApp/Resources/Art/food_bento.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_bento.imageset/food_bento.png",
+      "bytes": 1234496,
+      "sha256": "b40df21e0d993d88368a3653b8dcf285c04037282a9f9b43ae4198c41264e7f6",
+      "note": "Bento lunch box.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        49,
+        1202,
+        1214
+      ],
+      "alpha_bbox_at_128": [
+        96,
+        236,
+        1155,
+        1082
+      ]
+    },
+    "character_bandana": {
+      "source": "resources/figma-reference/assets/02d218503dd73020f349a349e1925519c02dee80.png",
+      "source_internal_path": "images/02d218503dd73020f349a349e1925519c02dee80",
+      "file": "KanshanApp/Resources/Art/character_bandana.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_bandana.imageset/character_bandana.png",
+      "bytes": 1566642,
+      "sha256": "d2fd84ab45ec4970e66ae375520ae3e61d2303f1528659fcd34f78ee5fe8b94a",
+      "note": "Static character wearing blue bandana.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        928,
+        1695
+      ],
+      "alpha_bbox_at_128": [
+        3,
+        0,
+        922,
+        1695
+      ]
+    },
+    "outfit_bell": {
+      "source": "resources/figma-reference/assets/5ecafd749d38eadd34c1058116f3496e0b4fc794.png",
+      "source_internal_path": "images/5ecafd749d38eadd34c1058116f3496e0b4fc794",
+      "file": "KanshanApp/Resources/Art/outfit_bell.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_bell.imageset/outfit_bell.png",
+      "bytes": 1047560,
+      "sha256": "18e0342e3233d46c2423b0d555913d2977df8d71aa14210371636732779e33d9",
+      "note": "Bell with blue ribbon, static accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        17,
+        1224,
+        1222
+      ],
+      "alpha_bbox_at_128": [
+        185,
+        143,
+        1048,
+        1135
+      ]
+    },
+    "table": {
+      "source": "resources/figma-reference/assets/5b12045a9c4f9483d4d2ef32065c291a7664aaf9.png",
+      "source_internal_path": "images/5b12045a9c4f9483d4d2ef32065c291a7664aaf9",
+      "file": "KanshanApp/Resources/Art/table.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/table.imageset/table.png",
+      "bytes": 61526,
+      "sha256": "e6c1627fb43631696844f25a76c86b725c73d755e6f1f1103482526c455e271f",
+      "note": "Low round table with cookies.",
+      "width": 305,
+      "height": 205,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        10,
+        8,
+        293,
+        191
+      ],
+      "alpha_bbox_at_128": [
+        10,
+        8,
+        293,
+        191
+      ]
+    },
+    "outfit_scarf_blue": {
+      "source": "resources/figma-reference/assets/052cfcd6d23da4ee34745d2e108c0ace0829a77e.png",
+      "source_internal_path": "images/052cfcd6d23da4ee34745d2e108c0ace0829a77e",
+      "file": "KanshanApp/Resources/Art/outfit_scarf_blue.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/outfit_scarf_blue.imageset/outfit_scarf_blue.png",
+      "bytes": 1051779,
+      "sha256": "2f165533228f18524173db9693e37529f7433c689f54306b19b58f2cd7384f27",
+      "note": "Blue striped scarf, static accessory.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        5,
+        1198,
+        1190
+      ],
+      "alpha_bbox_at_128": [
+        166,
+        171,
+        1073,
+        1171
+      ]
+    },
+    "wardrobe": {
+      "source": "resources/figma-reference/assets/a8c67b5586076bfa197743843a4ca1f8c124bcda.png",
+      "source_internal_path": "images/a8c67b5586076bfa197743843a4ca1f8c124bcda",
+      "file": "KanshanApp/Resources/Art/wardrobe.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/wardrobe.imageset/wardrobe.png",
+      "bytes": 171725,
+      "sha256": "5ab90ba4d21ceedfc83a9a6bcba2ad16b1bf9974302ed2244ace7a6ca050cbb7",
+      "note": "Separate blue wardrobe with hanging scarf.",
+      "width": 273,
+      "height": 423,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        273,
+        423
+      ],
+      "alpha_bbox_at_128": [
+        1,
+        1,
+        273,
+        422
+      ]
+    },
+    "room_background_thumbnail": {
+      "source": "resources/figma-reference/assets/97205723166c2c1c342bb50186bb1fc507ccf1c2.png",
+      "source_internal_path": "images/97205723166c2c1c342bb50186bb1fc507ccf1c2",
+      "file": "KanshanApp/Resources/Art/room_background_thumbnail.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_background_thumbnail.imageset/room_background_thumbnail.png",
+      "bytes": 208538,
+      "sha256": "742b0cfed42825444485bbf93f6c3d2e79f1f9b5d269b1a161167a948718ea68",
+      "note": "Small furnished room preview, no character.",
+      "width": 256,
+      "height": 384,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        256,
+        384
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        256,
+        384
+      ]
+    },
+    "bed": {
+      "source": "resources/figma-reference/assets/bee7f23410380b3c896110991fd1622eaac46ac5.png",
+      "source_internal_path": "images/bee7f23410380b3c896110991fd1622eaac46ac5",
+      "file": "KanshanApp/Resources/Art/bed.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/bed.imageset/bed.png",
+      "bytes": 273793,
+      "sha256": "1fbba39a549ad070de5d67a05432c776e4a2275c4cff7c39722e0ca945a32734",
+      "note": "Bed, platform, and supporting posts.",
+      "width": 842,
+      "height": 424,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        842,
+        424
+      ],
+      "alpha_bbox_at_128": [
+        1,
+        1,
+        842,
+        424
+      ]
+    },
+    "food_rice": {
+      "source": "resources/figma-reference/assets/fc1019752870a66a8f65213571d6437146a0639c.png",
+      "source_internal_path": "images/fc1019752870a66a8f65213571d6437146a0639c",
+      "file": "KanshanApp/Resources/Art/food_rice.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_rice.imageset/food_rice.png",
+      "bytes": 962926,
+      "sha256": "4b0e8dcc8f43387df6aa481f831dc7f8a528124a5a080eab4dce2e2449fdcdc3",
+      "note": "Rice ball.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1218,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        126,
+        205,
+        1115,
+        1116
+      ]
+    },
+    "app_icon_small": {
+      "source": "resources/figma-reference/assets/aa27f6a97a8992e57f28f6361b864e0248e87592.png",
+      "source_internal_path": "images/aa27f6a97a8992e57f28f6361b864e0248e87592",
+      "file": "KanshanApp/Resources/Art/app_icon_small.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/app_icon_small.imageset/app_icon_small.png",
+      "bytes": 161710,
+      "sha256": "9adbc2e2a21da5e4e955ba2bc495921cfe973321098b3fc90976ec1239c02568",
+      "note": "Small transparent rounded stamp icon.",
+      "width": 314,
+      "height": 314,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        314,
+        314
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        314,
+        314
+      ]
+    },
+    "character_bell": {
+      "source": "resources/figma-reference/assets/cb0eff64516e9a8b0b584230661dd76641024720.png",
+      "source_internal_path": "images/cb0eff64516e9a8b0b584230661dd76641024720",
+      "file": "KanshanApp/Resources/Art/character_bell.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_bell.imageset/character_bell.png",
+      "bytes": 1453986,
+      "sha256": "2dad48a27ad4f254667b4624aaf94fd400ba5aa635b6c1415810d6c1a8a2f921",
+      "note": "Static character wearing bell.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        928,
+        1695
+      ],
+      "alpha_bbox_at_128": [
+        1,
+        0,
+        927,
+        1694
+      ]
+    },
+    "food_cocoa": {
+      "source": "resources/figma-reference/assets/5de4d5268e3b3955fecd1033d7a4367c1a742891.png",
+      "source_internal_path": "images/5de4d5268e3b3955fecd1033d7a4367c1a742891",
+      "file": "KanshanApp/Resources/Art/food_cocoa.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/food_cocoa.imageset/food_cocoa.png",
+      "bytes": 902003,
+      "sha256": "2c737ad8da7ba87877c1c36bbde591e51dbf161ec81d2e37d28e85b1cdf2ab61",
+      "note": "Mug of cocoa.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        18,
+        1232,
+        1218
+      ],
+      "alpha_bbox_at_128": [
+        199,
+        94,
+        1088,
+        1190
+      ]
+    },
+    "nightstand": {
+      "source": "resources/figma-reference/assets/22552128a1c0c86d30e043eaae837a37b89a5f71.png",
+      "source_internal_path": "images/22552128a1c0c86d30e043eaae837a37b89a5f71",
+      "file": "KanshanApp/Resources/Art/nightstand.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/nightstand.imageset/nightstand.png",
+      "bytes": 34732,
+      "sha256": "54557ab01f40b2af7e8c6657fb8bac162457ec2e00e4a46fb4b149222f95966f",
+      "note": "Small wooden nightstand with books.",
+      "width": 145,
+      "height": 145,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        145,
+        145
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        145,
+        145
+      ]
+    },
+    "room_warm_glow": {
+      "source": "resources/figma-reference/assets/64a5a73d3a9941f3651743ebfb4766a98d9bb39f.png",
+      "source_internal_path": "images/64a5a73d3a9941f3651743ebfb4766a98d9bb39f",
+      "file": "KanshanApp/Resources/Art/room_warm_glow.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_warm_glow.imageset/room_warm_glow.png",
+      "bytes": 18157,
+      "sha256": "0d0bdbc515ad8409a8a6b8609c63e03cb6e65895e197bcfb79fd5e4a3f8fe125",
+      "note": "Soft warm vertical glow.",
+      "width": 300,
+      "height": 410,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        88
+      ],
+      "alpha_bbox": [
+        3,
+        13,
+        252,
+        382
+      ],
+      "alpha_bbox_at_128": null
+    },
+    "room_landscape_preview": {
+      "source": "resources/figma-reference/assets/c722937082a7fb41a0b34b6851272da7f20faf7d.png",
+      "source_internal_path": "images/c722937082a7fb41a0b34b6851272da7f20faf7d",
+      "file": "KanshanApp/Resources/Art/room_landscape_preview.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_landscape_preview.imageset/room_landscape_preview.png",
+      "bytes": 222078,
+      "sha256": "4e0251286f9ed32dab21ec12bed01580a5481b2f39f4d5dd4de94514c3fcd462",
+      "note": "Landscape room presentation with blank left area.",
+      "width": 480,
+      "height": 270,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        480,
+        270
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        480,
+        270
+      ]
+    },
+    "character_standing": {
+      "source": "resources/figma-reference/assets/6a8034e81e8dac2daa3a4738bc221ffeb522d7c8.png",
+      "source_internal_path": "images/6a8034e81e8dac2daa3a4738bc221ffeb522d7c8",
+      "file": "KanshanApp/Resources/Art/character_standing.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_standing.imageset/character_standing.png",
+      "bytes": 705712,
+      "sha256": "9a01c5dd93589093eb84757e20ddc4ac0164c9d3b02d8eb65b3851e56c86e01d",
+      "note": "High-resolution bare standing character.",
+      "width": 1145,
+      "height": 1374,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        49,
+        53,
+        1064,
+        1313
+      ],
+      "alpha_bbox_at_128": [
+        242,
+        113,
+        895,
+        1308
+      ]
+    },
+    "letter_paper": {
+      "source": "resources/figma-reference/assets/060bc3ec175a7ca108caefb2b76bf9713f408de3.png",
+      "source_internal_path": "images/060bc3ec175a7ca108caefb2b76bf9713f408de3",
+      "file": "KanshanApp/Resources/Art/letter_paper.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/letter_paper.imageset/letter_paper.png",
+      "bytes": 1791803,
+      "sha256": "b1b5e94db40ce16c48600334ee0cfef847a19fe179bb62d71f017cb2739f2625",
+      "note": "Transparent hand-painted pale blue letter paper.",
+      "width": 1014,
+      "height": 1551,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1013,
+        1551
+      ],
+      "alpha_bbox_at_128": [
+        16,
+        31,
+        995,
+        1523
+      ]
+    },
+    "app_icon": {
+      "source": "resources/figma-reference/assets/51df22997a3db50283bc21a2f36f71fad7b2b1b8.png",
+      "source_internal_path": "images/51df22997a3db50283bc21a2f36f71fad7b2b1b8",
+      "file": "KanshanApp/Resources/Art/app_icon.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/app_icon.imageset/app_icon.png",
+      "bytes": 1886550,
+      "sha256": "a485bab6582c160cb53fdb883a6b138d8bf92e699ef0aba0bbf3d589b64c3b87",
+      "note": "High-resolution opaque stamp icon source.",
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1254,
+        1254
+      ]
+    },
+    "room_background": {
+      "source": "resources/figma-reference/assets/01db7937be9a9067ef5d28af3bd8291a6e2581e5.png",
+      "source_internal_path": "images/01db7937be9a9067ef5d28af3bd8291a6e2581e5",
+      "file": "KanshanApp/Resources/Art/room_background.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_background.imageset/room_background.png",
+      "bytes": 1995224,
+      "sha256": "ca18a7e5b0be15732996480b17ab478669d12621dfc7c70d28928ae3734fc892",
+      "note": "Furnished room background; includes furniture, no character.",
+      "width": 1024,
+      "height": 1536,
+      "mode": "RGB",
+      "has_alpha_channel": false,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    "room_presentation": {
+      "source": "resources/figma-reference/assets/e04a0fd0ce11d0ca26ebe1d1760816d4ce369c6e.png",
+      "source_internal_path": "images/e04a0fd0ce11d0ca26ebe1d1760816d4ce369c6e",
+      "file": "KanshanApp/Resources/Art/room_presentation.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/room_presentation.imageset/room_presentation.png",
+      "bytes": 2425686,
+      "sha256": "73cbbc6158efc1b7bee7cf32c9d08e1ddb5245ee484a1617f96db69a8b90fd29",
+      "note": "Large landscape room presentation with blank left area.",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": false,
+      "alpha_range": [
+        255,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "alpha_bbox_at_128": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    "character_scarf_red": {
+      "source": "resources/figma-reference/assets/672827387dfe1dae6b107c9c65d745c8e9e17655.png",
+      "source_internal_path": "images/672827387dfe1dae6b107c9c65d745c8e9e17655",
+      "file": "KanshanApp/Resources/Art/character_scarf_red.png",
+      "catalog_file": "KanshanApp/Resources/Assets.xcassets/character_scarf_red.imageset/character_scarf_red.png",
+      "bytes": 1209816,
+      "sha256": "4b6304a8642a6f0d088ed592b1b36245379e3e98dfc2c152b54ad7ecbeb1fbef",
+      "note": "Static character wearing red scarf.",
+      "width": 928,
+      "height": 1695,
+      "mode": "RGBA",
+      "has_alpha_channel": true,
+      "has_transparency": true,
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        881,
+        1657
+      ],
+      "alpha_bbox_at_128": [
+        54,
+        98,
+        878,
+        1615
+      ],
+      "alias_of": "character_scarf"
+    }
+  },
+  "app_icon_derived": {
+    "file": "KanshanApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGB",
+    "has_transparency": false
+  }
+}

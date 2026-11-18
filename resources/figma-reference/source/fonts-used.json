@@ -1,0 +1,968 @@
+{
+  "source": "../screens/最终版-页面参考.pdf",
+  "method": "Inspect PDF page and Form XObject Resources /Font dictionaries; list unique BaseFont and FontDescriptor FontName values without extracting glyph/font programs.",
+  "base_font_count": 0,
+  "base_font_names": [],
+  "font_resource_count": 95,
+  "font_subtypes": {
+    "Type3": 95
+  },
+  "font_descriptor_names": [
+    "FigmaGlyphs"
+  ],
+  "font_binaries_separately_downloaded": false,
+  "original_font_families_recoverable_from_pdf": false,
+  "note": "该PDF字体资源为Type3，FontDescriptor名称为FigmaGlyphs，未包含BaseFont字段。此名称是导出字形资源，不是原设计字体名称；原始字体家族应在.fig文字图层中核对。没有提取字形或字体程序作为可安装字体。",
+  "font_resources": [
+    {
+      "object_id": "66:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        1
+      ]
+    },
+    {
+      "object_id": "192:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        2
+      ]
+    },
+    {
+      "object_id": "518:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "object_id": "1000:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        3
+      ]
+    },
+    {
+      "object_id": "1230:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "object_id": "1712:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        4
+      ]
+    },
+    {
+      "object_id": "1940:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "object_id": "2422:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        5
+      ]
+    },
+    {
+      "object_id": "2584:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        6
+      ]
+    },
+    {
+      "object_id": "2822:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        7
+      ]
+    },
+    {
+      "object_id": "2880:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        8
+      ]
+    },
+    {
+      "object_id": "2966:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        9
+      ]
+    },
+    {
+      "object_id": "3042:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        10
+      ]
+    },
+    {
+      "object_id": "3164:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        11
+      ]
+    },
+    {
+      "object_id": "3226:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        12
+      ]
+    },
+    {
+      "object_id": "3584:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        13
+      ]
+    },
+    {
+      "object_id": "3914:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        14
+      ]
+    },
+    {
+      "object_id": "4252:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        15
+      ]
+    },
+    {
+      "object_id": "4272:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        16
+      ]
+    },
+    {
+      "object_id": "4384:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        17
+      ]
+    },
+    {
+      "object_id": "4530:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        18
+      ]
+    },
+    {
+      "object_id": "4694:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        19
+      ]
+    },
+    {
+      "object_id": "4802:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        20
+      ]
+    },
+    {
+      "object_id": "5076:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        21
+      ]
+    },
+    {
+      "object_id": "5380:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        22
+      ]
+    },
+    {
+      "object_id": "5446:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        23
+      ]
+    },
+    {
+      "object_id": "5886:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        26
+      ]
+    },
+    {
+      "object_id": "6266:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        27
+      ]
+    },
+    {
+      "object_id": "6646:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        28
+      ]
+    },
+    {
+      "object_id": "6826:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        29
+      ]
+    },
+    {
+      "object_id": "7126:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        30
+      ]
+    },
+    {
+      "object_id": "7306:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        31
+      ]
+    },
+    {
+      "object_id": "7350:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        32
+      ]
+    },
+    {
+      "object_id": "7398:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        33
+      ]
+    },
+    {
+      "object_id": "7778:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        34
+      ]
+    },
+    {
+      "object_id": "8074:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        35
+      ]
+    },
+    {
+      "object_id": "8292:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        36
+      ]
+    },
+    {
+      "object_id": "8348:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        37
+      ]
+    },
+    {
+      "object_id": "8382:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        38
+      ]
+    },
+    {
+      "object_id": "8720:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        39
+      ]
+    },
+    {
+      "object_id": "8812:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        40
+      ]
+    },
+    {
+      "object_id": "8948:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        41
+      ]
+    },
+    {
+      "object_id": "9200:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        42
+      ]
+    },
+    {
+      "object_id": "9484:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        43
+      ]
+    },
+    {
+      "object_id": "9698:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        44
+      ]
+    },
+    {
+      "object_id": "9774:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        45
+      ]
+    },
+    {
+      "object_id": "9816:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        46
+      ]
+    },
+    {
+      "object_id": "9860:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        47
+      ]
+    },
+    {
+      "object_id": "9976:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        48
+      ]
+    },
+    {
+      "object_id": "10110:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        49
+      ]
+    },
+    {
+      "object_id": "10592:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        50
+      ]
+    },
+    {
+      "object_id": "10682:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        51
+      ]
+    },
+    {
+      "object_id": "10954:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        52
+      ]
+    },
+    {
+      "object_id": "10994:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        53
+      ]
+    },
+    {
+      "object_id": "11450:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        54
+      ]
+    },
+    {
+      "object_id": "11742:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        55
+      ]
+    },
+    {
+      "object_id": "11942:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        56
+      ]
+    },
+    {
+      "object_id": "12094:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        57
+      ]
+    },
+    {
+      "object_id": "12150:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        58
+      ]
+    },
+    {
+      "object_id": "12594:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        59
+      ]
+    },
+    {
+      "object_id": "13022:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        60
+      ]
+    },
+    {
+      "object_id": "13436:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        62
+      ]
+    },
+    {
+      "object_id": "13846:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        63
+      ]
+    },
+    {
+      "object_id": "14256:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        64
+      ]
+    },
+    {
+      "object_id": "14666:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        65
+      ]
+    },
+    {
+      "object_id": "14894:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        66
+      ]
+    },
+    {
+      "object_id": "15118:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        67
+      ]
+    },
+    {
+      "object_id": "15338:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        68
+      ]
+    },
+    {
+      "object_id": "15558:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        69
+      ]
+    },
+    {
+      "object_id": "15852:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        70
+      ]
+    },
+    {
+      "object_id": "16006:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        71
+      ]
+    },
+    {
+      "object_id": "16168:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        72
+      ]
+    },
+    {
+      "object_id": "16332:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        73
+      ]
+    },
+    {
+      "object_id": "16498:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        74
+      ]
+    },
+    {
+      "object_id": "16666:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        75
+      ]
+    },
+    {
+      "object_id": "16836:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        76
+      ]
+    },
+    {
+      "object_id": "17002:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        77
+      ]
+    },
+    {
+      "object_id": "17168:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        78
+      ]
+    },
+    {
+      "object_id": "17334:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        79
+      ]
+    },
+    {
+      "object_id": "17440:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        80
+      ]
+    },
+    {
+      "object_id": "17506:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        81
+      ]
+    },
+    {
+      "object_id": "17626:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        82
+      ]
+    },
+    {
+      "object_id": "17746:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        83
+      ]
+    },
+    {
+      "object_id": "18024:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        84
+      ]
+    },
+    {
+      "object_id": "18314:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        85
+      ]
+    },
+    {
+      "object_id": "18624:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        86
+      ]
+    },
+    {
+      "object_id": "18926:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        87
+      ]
+    },
+    {
+      "object_id": "19242:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        88
+      ]
+    },
+    {
+      "object_id": "19556:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        89
+      ]
+    },
+    {
+      "object_id": "19644:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        90
+      ]
+    },
+    {
+      "object_id": "19768:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        91
+      ]
+    },
+    {
+      "object_id": "19928:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        92
+      ]
+    },
+    {
+      "object_id": "19984:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        93
+      ]
+    },
+    {
+      "object_id": "20238:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        94
+      ]
+    },
+    {
+      "object_id": "20468:0",
+      "subtype": "Type3",
+      "base_font": null,
+      "font_descriptor_name": "FigmaGlyphs",
+      "embedded_font_program_present": false,
+      "pages": [
+        95
+      ]
+    }
+  ]
+}

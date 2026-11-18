@@ -1,0 +1,25 @@
+{
+  "terms": [
+    "看山工作台",
+    "kstation",
+    "chat/completions",
+    "base_url",
+    "base url",
+    "模型 API",
+    "模型API",
+    "Token 补贴",
+    "800 美元"
+  ],
+  "hits": [
+    {
+      "archive_path": "zhihu/references/hackathon.md",
+      "line": 161,
+      "context": "159: - 校内奖（合作高校单独评选）：单校有效作品达到 25 份以上时可享；每校冠军 1 队 2000 元、亚军 1 队 1000 元、季军 2 队各 500 元、优秀奖 2 队各 300 元。按队长所在学校归属，可与主奖、赛道奖叠加。\n160: - 有效作品团队可获得电子参赛证书、周边和流量扶持；入围及获奖选手可获得实体获奖证书，并按对应奖项享有实习、面试、内推及孵化对接机会。\n161: - “参赛队伍额外权益”章节写明每人可获得 800 美元看山工作台 Token 补贴；领取条件、发放与使用细则需向官方确认。\n162: - 手册规定获奖名单公示结束后 30 个工作日内完成奖金、电子证书、周边发放；获奖队伍需在公示期内提交完整领奖材料。\n163: "
+    },
+    {
+      "archive_path": "zhihu/references/http-api.md",
+      "line": 536,
+      "context": "534: | 说明 | 值 |\n535: | :- | :- |\n536: | HTTP URL | `https://developer.zhihu.com/v1/chat/completions` |\n537: | HTTP Method | `POST` |\n538: | 请求类型 | `application/json` |"
+    }
+  ]
+}

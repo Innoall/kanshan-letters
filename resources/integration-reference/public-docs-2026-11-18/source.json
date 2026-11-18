@@ -1,0 +1,45 @@
+{
+  "public_docs_api": "https://developer.zhihu.com/console/api/v3/docs",
+  "retrieved_at_utc": "2026-11-17T16:59:56.650112+00:00",
+  "sha256": "06aa4473f2653e2164616942738d7e1f505891d9931860bf922b38b311d552a3",
+  "authenticated": false,
+  "source_discovery": "Official page bundle points to /console/api/v3/docs. Read-only GET with no browser/session/cookies.",
+  "files": [
+    {
+      "key": "authorization",
+      "title": "鉴权",
+      "doc_url": "https://developer.zhihu.com/docs?key=authorization",
+      "file": "authorization.md"
+    },
+    {
+      "key": "quota",
+      "title": "额度查询 API",
+      "doc_url": "https://developer.zhihu.com/docs?key=quota",
+      "file": "quota.md"
+    },
+    {
+      "key": "billing_price",
+      "title": "服务价格",
+      "doc_url": "https://developer.zhihu.com/docs?key=billing_price",
+      "file": "billing_price.md"
+    },
+    {
+      "key": "zhihu_search",
+      "title": "知乎搜索 API",
+      "doc_url": "https://developer.zhihu.com/docs?key=zhihu_search",
+      "file": "zhihu_search.md"
+    },
+    {
+      "key": "zhida",
+      "title": "直答 API",
+      "doc_url": "https://developer.zhihu.com/docs?key=zhida",
+      "file": "zhida.md"
+    },
+    {
+      "key": "zhihu_oauth_integrated",
+      "title": "接入知乎 OAuth",
+      "doc_url": "https://developer.zhihu.com/docs?key=zhihu_oauth_integrated",
+      "file": "zhihu_oauth_integrated.md"
+    }
+  ]
+}

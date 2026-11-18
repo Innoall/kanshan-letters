@@ -1,0 +1,4 @@
+// Optional machine-local development settings. Never put model credentials here.
+KANSHAN_API_BASE_URL =
+KANSHAN_DEVELOPMENT_TOKEN =
+#include? "Development.local.xcconfig"
